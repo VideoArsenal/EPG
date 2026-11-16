@@ -3,187 +3,307 @@
   <channel id="VideoArsenal">
     <display-name lang="ru">VideoArsenal</display-name>
   </channel>
-  <programme start="20261112234200 +0300" stop="20261113011727 +0300" channel="VideoArsenal">
-    <title lang="ru">Пятница 13-е (1980)</title>
-  </programme>
-  <programme start="20261113011727 +0300" stop="20261113024427 +0300" channel="VideoArsenal">
-    <title lang="ru">Пятница 13-е – Часть 2 (1981)</title>
-  </programme>
-  <programme start="20261113024427 +0300" stop="20261113041941 +0300" channel="VideoArsenal">
-    <title lang="ru">Пятница 13-е – Часть 3 (1982)</title>
-  </programme>
-  <programme start="20261113041941 +0300" stop="20261113055106 +0300" channel="VideoArsenal">
-    <title lang="ru">Пятница 13-е – Часть 4- Последняя глава (1984)</title>
-  </programme>
-  <programme start="20261113055106 +0300" stop="20261113072324 +0300" channel="VideoArsenal">
-    <title lang="ru">Пятница 13-е – Часть 5- Новое начало (1985)</title>
-  </programme>
-  <programme start="20261113072324 +0300" stop="20261113085036 +0300" channel="VideoArsenal">
-    <title lang="ru">Пятница 13-е – Часть 6- Джейсон жив! (1986)</title>
-  </programme>
-  <programme start="20261113085036 +0300" stop="20261113101855 +0300" channel="VideoArsenal">
-    <title lang="ru">Пятница 13-е – Часть 7- Новая кровь (1988)</title>
-  </programme>
-  <programme start="20261113101855 +0300" stop="20261113115923 +0300" channel="VideoArsenal">
-    <title lang="ru">Пятница 13-е – Часть 8- Джейсон штурмует Манхэттен (1989)</title>
-  </programme>
-  <programme start="20261113115923 +0300" stop="20261113132708 +0300" channel="VideoArsenal">
-    <title lang="ru">Джейсон отправляется в ад- Последняя пятница (1993)</title>
-  </programme>
-  <programme start="20261113132708 +0300" stop="20261113145850 +0300" channel="VideoArsenal">
-    <title lang="ru">Джейсон Х (2000)</title>
-  </programme>
-  <programme start="20261113145850 +0300" stop="20261113163418 +0300" channel="VideoArsenal">
-    <title lang="ru">Пятница 13-е (1980)</title>
-  </programme>
-  <programme start="20261113163418 +0300" stop="20261113180117 +0300" channel="VideoArsenal">
-    <title lang="ru">Пятница 13-е – Часть 2 (1981)</title>
-  </programme>
-  <programme start="20261113180117 +0300" stop="20261113193632 +0300" channel="VideoArsenal">
-    <title lang="ru">Пятница 13-е – Часть 3 (1982)</title>
-  </programme>
-  <programme start="20261113193632 +0300" stop="20261113210756 +0300" channel="VideoArsenal">
-    <title lang="ru">Пятница 13-е – Часть 4- Последняя глава (1984)</title>
-  </programme>
-  <programme start="20261113210756 +0300" stop="20261113224014 +0300" channel="VideoArsenal">
-    <title lang="ru">Пятница 13-е – Часть 5- Новое начало (1985)</title>
-  </programme>
-  <programme start="20261113224014 +0300" stop="20261114000726 +0300" channel="VideoArsenal">
-    <title lang="ru">Пятница 13-е – Часть 6- Джейсон жив! (1986)</title>
-  </programme>
-  <programme start="20261114000726 +0300" stop="20261114022151 +0300" channel="VideoArsenal">
+  <programme start="20261116204900 +0300" stop="20261116230324 +0300" channel="VideoArsenal">
     <title lang="ru">Удачи, веселья, не сдохни (2025)</title>
   </programme>
-  <programme start="20261114022151 +0300" stop="20261114035449 +0300" channel="VideoArsenal">
-    <title lang="ru">Поцелуй перед смертью (1991)</title>
+  <programme start="20261116230324 +0300" stop="20261117011144 +0300" channel="VideoArsenal">
+    <title lang="ru">И целого мира мало (1999)</title>
   </programme>
-  <programme start="20261114035449 +0300" stop="20261114050334 +0300" channel="VideoArsenal">
-    <title lang="ru">Я гуляла с зомби (1943)</title>
+  <programme start="20261117011144 +0300" stop="20261117023852 +0300" channel="VideoArsenal">
+    <title lang="ru">Похитители тел (1993)</title>
   </programme>
-  <programme start="20261114050334 +0300" stop="20261114063610 +0300" channel="VideoArsenal">
-    <title lang="ru">ИИ- Восстание машин (2024)</title>
+  <programme start="20261117023852 +0300" stop="20261117043712 +0300" channel="VideoArsenal">
+    <title lang="ru">Собачьи звёзды (2026)</title>
   </programme>
-  <programme start="20261114063610 +0300" stop="20261114081417 +0300" channel="VideoArsenal">
-    <title lang="ru">Кэрри (1976)</title>
+  <programme start="20261117043712 +0300" stop="20261117074012 +0300" channel="VideoArsenal">
+    <title lang="ru">Салемские вампиры (1979)</title>
   </programme>
-  <programme start="20261114081417 +0300" stop="20261114101338 +0300" channel="VideoArsenal">
-    <title lang="ru">Завтра не умрет никогда (1997)</title>
+  <programme start="20261117074012 +0300" stop="20261117091847 +0300" channel="VideoArsenal">
+    <title lang="ru">Прикрытие (1995)</title>
   </programme>
-  <programme start="20261114101338 +0300" stop="20261114113627 +0300" channel="VideoArsenal">
-    <title lang="ru">Корни- Сага о вампирах (2026)</title>
+  <programme start="20261117091847 +0300" stop="20261117112349 +0300" channel="VideoArsenal">
+    <title lang="ru">Ничего личного (2009)</title>
   </programme>
-  <programme start="20261114113627 +0300" stop="20261114140439 +0300" channel="VideoArsenal">
-    <title lang="ru">Фуриоса- Хроники Безумного Макса (2024)</title>
+  <programme start="20261117112349 +0300" stop="20261117125916 +0300" channel="VideoArsenal">
+    <title lang="ru">Призрак (1963)</title>
   </programme>
-  <programme start="20261114140439 +0300" stop="20261114153235 +0300" channel="VideoArsenal">
-    <title lang="ru">Громила (2014)</title>
+  <programme start="20261117125916 +0300" stop="20261117143432 +0300" channel="VideoArsenal">
+    <title lang="ru">Лепрекон 4- В космосе (1996)</title>
   </programme>
-  <programme start="20261114153235 +0300" stop="20261114172143 +0300" channel="VideoArsenal">
-    <title lang="ru">Дитя человеческое (2006)</title>
+  <programme start="20261117143432 +0300" stop="20261117155412 +0300" channel="VideoArsenal">
+    <title lang="ru">Отроки во Вселенной (1974)</title>
   </programme>
-  <programme start="20261114172143 +0300" stop="20261114190743 +0300" channel="VideoArsenal">
-    <title lang="ru">Уничтожь их (2024)</title>
+  <programme start="20261117155412 +0300" stop="20261117181758 +0300" channel="VideoArsenal">
+    <title lang="ru">Сияние (1980)</title>
   </programme>
-  <programme start="20261114190743 +0300" stop="20261114203526 +0300" channel="VideoArsenal">
-    <title lang="ru">Ужасный секрет доктора Хичкока (1962)</title>
+  <programme start="20261117181758 +0300" stop="20261117200808 +0300" channel="VideoArsenal">
+    <title lang="ru">Амстердамский кошмар 2 (2025)</title>
   </programme>
-  <programme start="20261114203526 +0300" stop="20261114220843 +0300" channel="VideoArsenal">
-    <title lang="ru">Лепрекон 3- Приключения в Лас-Вегасе (1995)</title>
+  <programme start="20261117200808 +0300" stop="20261117223943 +0300" channel="VideoArsenal">
+    <title lang="ru">Кодекс Данте (2025)</title>
   </programme>
-  <programme start="20261114220843 +0300" stop="20261114232835 +0300" channel="VideoArsenal">
-    <title lang="ru">Москва — Кассиопея (1973)</title>
+  <programme start="20261117223943 +0300" stop="20261118001747 +0300" channel="VideoArsenal">
+    <title lang="ru">Замок Уиджи (2024)</title>
   </programme>
-  <programme start="20261114232835 +0300" stop="20261115011051 +0300" channel="VideoArsenal">
-    <title lang="ru">1922 (2017)</title>
+  <programme start="20261118001747 +0300" stop="20261118023134 +0300" channel="VideoArsenal">
+    <title lang="ru">Чёрная Вдова (2021)</title>
   </programme>
-  <programme start="20261115011051 +0300" stop="20261115030427 +0300" channel="VideoArsenal">
-    <title lang="ru">Амстердамский кошмар (1988)</title>
+  <programme start="20261118023134 +0300" stop="20261118043155 +0300" channel="VideoArsenal">
+    <title lang="ru">Калейдоскоп ужасов (1982)</title>
   </programme>
-  <programme start="20261115030427 +0300" stop="20261115044215 +0300" channel="VideoArsenal">
-    <title lang="ru">Иллюзия убийства (2025)</title>
+  <programme start="20261118043155 +0300" stop="20261118062428 +0300" channel="VideoArsenal">
+    <title lang="ru">Левша (2026)</title>
   </programme>
-  <programme start="20261115044215 +0300" stop="20261115063552 +0300" channel="VideoArsenal">
-    <title lang="ru">Ведьмы из Сугаррамурди (2013)</title>
+  <programme start="20261118062428 +0300" stop="20261118075005 +0300" channel="VideoArsenal">
+    <title lang="ru">Поворотная точка (1952)</title>
   </programme>
-  <programme start="20261115063552 +0300" stop="20261115085550 +0300" channel="VideoArsenal">
-    <title lang="ru">Первому игроку приготовиться (2018)</title>
+  <programme start="20261118075005 +0300" stop="20261118092204 +0300" channel="VideoArsenal">
+    <title lang="ru">Бабба Хо-Теп (2002)</title>
   </programme>
-  <programme start="20261115085550 +0300" stop="20261115102849 +0300" channel="VideoArsenal">
-    <title lang="ru">Газонокосильщик 2- За пределами киберпространства (1995)</title>
+  <programme start="20261118092204 +0300" stop="20261118105424 +0300" channel="VideoArsenal">
+    <title lang="ru">Натиск (2026)</title>
   </programme>
-  <programme start="20261115102849 +0300" stop="20261115124313 +0300" channel="VideoArsenal">
-    <title lang="ru">Удачи, веселья, не сдохни (2025)</title>
+  <programme start="20261118105424 +0300" stop="20261118123916 +0300" channel="VideoArsenal">
+    <title lang="ru">Кэрри 2- Ярость (1999)</title>
   </programme>
-  <programme start="20261115124313 +0300" stop="20261115141612 +0300" channel="VideoArsenal">
-    <title lang="ru">Поцелуй перед смертью (1991)</title>
+  <programme start="20261118123916 +0300" stop="20261118144736 +0300" channel="VideoArsenal">
+    <title lang="ru">И целого мира мало (1999)</title>
   </programme>
-  <programme start="20261115141612 +0300" stop="20261115152457 +0300" channel="VideoArsenal">
-    <title lang="ru">Я гуляла с зомби (1943)</title>
+  <programme start="20261118144736 +0300" stop="20261118161445 +0300" channel="VideoArsenal">
+    <title lang="ru">Похитители тел (1993)</title>
   </programme>
-  <programme start="20261115152457 +0300" stop="20261115165732 +0300" channel="VideoArsenal">
-    <title lang="ru">ИИ- Восстание машин (2024)</title>
+  <programme start="20261118161445 +0300" stop="20261118181305 +0300" channel="VideoArsenal">
+    <title lang="ru">Собачьи звёзды (2026)</title>
   </programme>
-  <programme start="20261115165732 +0300" stop="20261115183540 +0300" channel="VideoArsenal">
-    <title lang="ru">Кэрри (1976)</title>
+  <programme start="20261118181305 +0300" stop="20261118211604 +0300" channel="VideoArsenal">
+    <title lang="ru">Салемские вампиры (1979)</title>
   </programme>
-  <programme start="20261115183540 +0300" stop="20261115203500 +0300" channel="VideoArsenal">
-    <title lang="ru">Завтра не умрет никогда (1997)</title>
+  <programme start="20261118211604 +0300" stop="20261118225439 +0300" channel="VideoArsenal">
+    <title lang="ru">Прикрытие (1995)</title>
   </programme>
-  <programme start="20261115203500 +0300" stop="20261115215750 +0300" channel="VideoArsenal">
-    <title lang="ru">Корни- Сага о вампирах (2026)</title>
+  <programme start="20261118225439 +0300" stop="20261119005942 +0300" channel="VideoArsenal">
+    <title lang="ru">Ничего личного (2009)</title>
   </programme>
-  <programme start="20261115215750 +0300" stop="20261116002601 +0300" channel="VideoArsenal">
-    <title lang="ru">Фуриоса- Хроники Безумного Макса (2024)</title>
+  <programme start="20261119005942 +0300" stop="20261119023508 +0300" channel="VideoArsenal">
+    <title lang="ru">Призрак (1963)</title>
   </programme>
-  <programme start="20261116002601 +0300" stop="20261116015357 +0300" channel="VideoArsenal">
-    <title lang="ru">Громила (2014)</title>
+  <programme start="20261119023508 +0300" stop="20261119041025 +0300" channel="VideoArsenal">
+    <title lang="ru">Лепрекон 4- В космосе (1996)</title>
   </programme>
-  <programme start="20261116015357 +0300" stop="20261116034305 +0300" channel="VideoArsenal">
-    <title lang="ru">Дитя человеческое (2006)</title>
+  <programme start="20261119041025 +0300" stop="20261119053004 +0300" channel="VideoArsenal">
+    <title lang="ru">Отроки во Вселенной (1974)</title>
   </programme>
-  <programme start="20261116034305 +0300" stop="20261116052905 +0300" channel="VideoArsenal">
-    <title lang="ru">Уничтожь их (2024)</title>
+  <programme start="20261119053004 +0300" stop="20261119075350 +0300" channel="VideoArsenal">
+    <title lang="ru">Сияние (1980)</title>
   </programme>
-  <programme start="20261116052905 +0300" stop="20261116065648 +0300" channel="VideoArsenal">
-    <title lang="ru">Ужасный секрет доктора Хичкока (1962)</title>
+  <programme start="20261119075350 +0300" stop="20261119094400 +0300" channel="VideoArsenal">
+    <title lang="ru">Амстердамский кошмар 2 (2025)</title>
   </programme>
-  <programme start="20261116065648 +0300" stop="20261116083005 +0300" channel="VideoArsenal">
-    <title lang="ru">Лепрекон 3- Приключения в Лас-Вегасе (1995)</title>
+  <programme start="20261119094400 +0300" stop="20261119121536 +0300" channel="VideoArsenal">
+    <title lang="ru">Кодекс Данте (2025)</title>
   </programme>
-  <programme start="20261116083005 +0300" stop="20261116094957 +0300" channel="VideoArsenal">
-    <title lang="ru">Москва — Кассиопея (1973)</title>
+  <programme start="20261119121536 +0300" stop="20261119135339 +0300" channel="VideoArsenal">
+    <title lang="ru">Замок Уиджи (2024)</title>
   </programme>
-  <programme start="20261116094957 +0300" stop="20261116113213 +0300" channel="VideoArsenal">
-    <title lang="ru">1922 (2017)</title>
+  <programme start="20261119135339 +0300" stop="20261119160726 +0300" channel="VideoArsenal">
+    <title lang="ru">Чёрная Вдова (2021)</title>
   </programme>
-  <programme start="20261116113213 +0300" stop="20261116132549 +0300" channel="VideoArsenal">
-    <title lang="ru">Амстердамский кошмар (1988)</title>
+  <programme start="20261119160726 +0300" stop="20261119180747 +0300" channel="VideoArsenal">
+    <title lang="ru">Калейдоскоп ужасов (1982)</title>
   </programme>
-  <programme start="20261116132549 +0300" stop="20261116150337 +0300" channel="VideoArsenal">
-    <title lang="ru">Иллюзия убийства (2025)</title>
+  <programme start="20261119180747 +0300" stop="20261119200020 +0300" channel="VideoArsenal">
+    <title lang="ru">Левша (2026)</title>
   </programme>
-  <programme start="20261116150337 +0300" stop="20261116165714 +0300" channel="VideoArsenal">
-    <title lang="ru">Ведьмы из Сугаррамурди (2013)</title>
+  <programme start="20261119200020 +0300" stop="20261119212558 +0300" channel="VideoArsenal">
+    <title lang="ru">Поворотная точка (1952)</title>
   </programme>
-  <programme start="20261116165714 +0300" stop="20261116191712 +0300" channel="VideoArsenal">
-    <title lang="ru">Первому игроку приготовиться (2018)</title>
+  <programme start="20261119212558 +0300" stop="20261119225756 +0300" channel="VideoArsenal">
+    <title lang="ru">Бабба Хо-Теп (2002)</title>
   </programme>
-  <programme start="20261116191712 +0300" stop="20261116205011 +0300" channel="VideoArsenal">
-    <title lang="ru">Газонокосильщик 2- За пределами киберпространства (1995)</title>
+  <programme start="20261119225756 +0300" stop="20261120003016 +0300" channel="VideoArsenal">
+    <title lang="ru">Натиск (2026)</title>
   </programme>
-  <programme start="20261116205011 +0300" stop="20261116230435 +0300" channel="VideoArsenal">
-    <title lang="ru">Удачи, веселья, не сдохни (2025)</title>
+  <programme start="20261120003016 +0300" stop="20261120021508 +0300" channel="VideoArsenal">
+    <title lang="ru">Кэрри 2- Ярость (1999)</title>
   </programme>
-  <programme start="20261116230435 +0300" stop="20261117003734 +0300" channel="VideoArsenal">
-    <title lang="ru">Поцелуй перед смертью (1991)</title>
+  <programme start="20261120021508 +0300" stop="20261120042328 +0300" channel="VideoArsenal">
+    <title lang="ru">И целого мира мало (1999)</title>
   </programme>
-  <programme start="20261117003734 +0300" stop="20261117014619 +0300" channel="VideoArsenal">
-    <title lang="ru">Я гуляла с зомби (1943)</title>
+  <programme start="20261120042328 +0300" stop="20261120055037 +0300" channel="VideoArsenal">
+    <title lang="ru">Похитители тел (1993)</title>
   </programme>
-  <programme start="20261117014619 +0300" stop="20261117031855 +0300" channel="VideoArsenal">
-    <title lang="ru">ИИ- Восстание машин (2024)</title>
+  <programme start="20261120055037 +0300" stop="20261120074857 +0300" channel="VideoArsenal">
+    <title lang="ru">Собачьи звёзды (2026)</title>
   </programme>
-  <programme start="20261117031855 +0300" stop="20261117045702 +0300" channel="VideoArsenal">
-    <title lang="ru">Кэрри (1976)</title>
+  <programme start="20261120074857 +0300" stop="20261120105156 +0300" channel="VideoArsenal">
+    <title lang="ru">Салемские вампиры (1979)</title>
+  </programme>
+  <programme start="20261120105156 +0300" stop="20261120123031 +0300" channel="VideoArsenal">
+    <title lang="ru">Прикрытие (1995)</title>
+  </programme>
+  <programme start="20261120123031 +0300" stop="20261120143534 +0300" channel="VideoArsenal">
+    <title lang="ru">Ничего личного (2009)</title>
+  </programme>
+  <programme start="20261120143534 +0300" stop="20261120161100 +0300" channel="VideoArsenal">
+    <title lang="ru">Призрак (1963)</title>
+  </programme>
+  <programme start="20261120161100 +0300" stop="20261120174617 +0300" channel="VideoArsenal">
+    <title lang="ru">Лепрекон 4- В космосе (1996)</title>
+  </programme>
+  <programme start="20261120174617 +0300" stop="20261120190557 +0300" channel="VideoArsenal">
+    <title lang="ru">Отроки во Вселенной (1974)</title>
+  </programme>
+  <programme start="20261120190557 +0300" stop="20261120212942 +0300" channel="VideoArsenal">
+    <title lang="ru">Сияние (1980)</title>
+  </programme>
+  <programme start="20261120212942 +0300" stop="20261120231952 +0300" channel="VideoArsenal">
+    <title lang="ru">Амстердамский кошмар 2 (2025)</title>
+  </programme>
+  <programme start="20261120231952 +0300" stop="20261121015128 +0300" channel="VideoArsenal">
+    <title lang="ru">Кодекс Данте (2025)</title>
+  </programme>
+  <programme start="20261121015128 +0300" stop="20261121032931 +0300" channel="VideoArsenal">
+    <title lang="ru">Замок Уиджи (2024)</title>
+  </programme>
+  <programme start="20261121032931 +0300" stop="20261121054318 +0300" channel="VideoArsenal">
+    <title lang="ru">Чёрная Вдова (2021)</title>
+  </programme>
+  <programme start="20261121054318 +0300" stop="20261121074339 +0300" channel="VideoArsenal">
+    <title lang="ru">Калейдоскоп ужасов (1982)</title>
+  </programme>
+  <programme start="20261121074339 +0300" stop="20261121093612 +0300" channel="VideoArsenal">
+    <title lang="ru">Левша (2026)</title>
+  </programme>
+  <programme start="20261121093612 +0300" stop="20261121110150 +0300" channel="VideoArsenal">
+    <title lang="ru">Поворотная точка (1952)</title>
+  </programme>
+  <programme start="20261121110150 +0300" stop="20261121123348 +0300" channel="VideoArsenal">
+    <title lang="ru">Бабба Хо-Теп (2002)</title>
+  </programme>
+  <programme start="20261121123348 +0300" stop="20261121140608 +0300" channel="VideoArsenal">
+    <title lang="ru">Натиск (2026)</title>
+  </programme>
+  <programme start="20261121140608 +0300" stop="20261121155100 +0300" channel="VideoArsenal">
+    <title lang="ru">Кэрри 2- Ярость (1999)</title>
+  </programme>
+  <programme start="20261121155100 +0300" stop="20261121175920 +0300" channel="VideoArsenal">
+    <title lang="ru">И целого мира мало (1999)</title>
+  </programme>
+  <programme start="20261121175920 +0300" stop="20261121192629 +0300" channel="VideoArsenal">
+    <title lang="ru">Похитители тел (1993)</title>
+  </programme>
+  <programme start="20261121192629 +0300" stop="20261121212449 +0300" channel="VideoArsenal">
+    <title lang="ru">Собачьи звёзды (2026)</title>
+  </programme>
+  <programme start="20261121212449 +0300" stop="20261122002748 +0300" channel="VideoArsenal">
+    <title lang="ru">Салемские вампиры (1979)</title>
+  </programme>
+  <programme start="20261122002748 +0300" stop="20261122020623 +0300" channel="VideoArsenal">
+    <title lang="ru">Прикрытие (1995)</title>
+  </programme>
+  <programme start="20261122020623 +0300" stop="20261122041126 +0300" channel="VideoArsenal">
+    <title lang="ru">Ничего личного (2009)</title>
+  </programme>
+  <programme start="20261122041126 +0300" stop="20261122054653 +0300" channel="VideoArsenal">
+    <title lang="ru">Призрак (1963)</title>
+  </programme>
+  <programme start="20261122054653 +0300" stop="20261122072209 +0300" channel="VideoArsenal">
+    <title lang="ru">Лепрекон 4- В космосе (1996)</title>
+  </programme>
+  <programme start="20261122072209 +0300" stop="20261122084149 +0300" channel="VideoArsenal">
+    <title lang="ru">Отроки во Вселенной (1974)</title>
+  </programme>
+  <programme start="20261122084149 +0300" stop="20261122110534 +0300" channel="VideoArsenal">
+    <title lang="ru">Сияние (1980)</title>
+  </programme>
+  <programme start="20261122110534 +0300" stop="20261122125544 +0300" channel="VideoArsenal">
+    <title lang="ru">Амстердамский кошмар 2 (2025)</title>
+  </programme>
+  <programme start="20261122125544 +0300" stop="20261122152720 +0300" channel="VideoArsenal">
+    <title lang="ru">Кодекс Данте (2025)</title>
+  </programme>
+  <programme start="20261122152720 +0300" stop="20261122170523 +0300" channel="VideoArsenal">
+    <title lang="ru">Замок Уиджи (2024)</title>
+  </programme>
+  <programme start="20261122170523 +0300" stop="20261122191910 +0300" channel="VideoArsenal">
+    <title lang="ru">Чёрная Вдова (2021)</title>
+  </programme>
+  <programme start="20261122191910 +0300" stop="20261122211931 +0300" channel="VideoArsenal">
+    <title lang="ru">Калейдоскоп ужасов (1982)</title>
+  </programme>
+  <programme start="20261122211931 +0300" stop="20261122231204 +0300" channel="VideoArsenal">
+    <title lang="ru">Левша (2026)</title>
+  </programme>
+  <programme start="20261122231204 +0300" stop="20261123003742 +0300" channel="VideoArsenal">
+    <title lang="ru">Поворотная точка (1952)</title>
+  </programme>
+  <programme start="20261123003742 +0300" stop="20261123020941 +0300" channel="VideoArsenal">
+    <title lang="ru">Бабба Хо-Теп (2002)</title>
+  </programme>
+  <programme start="20261123020941 +0300" stop="20261123034200 +0300" channel="VideoArsenal">
+    <title lang="ru">Натиск (2026)</title>
+  </programme>
+  <programme start="20261123034200 +0300" stop="20261123052652 +0300" channel="VideoArsenal">
+    <title lang="ru">Кэрри 2- Ярость (1999)</title>
+  </programme>
+  <programme start="20261123052652 +0300" stop="20261123073513 +0300" channel="VideoArsenal">
+    <title lang="ru">И целого мира мало (1999)</title>
+  </programme>
+  <programme start="20261123073513 +0300" stop="20261123090221 +0300" channel="VideoArsenal">
+    <title lang="ru">Похитители тел (1993)</title>
+  </programme>
+  <programme start="20261123090221 +0300" stop="20261123110041 +0300" channel="VideoArsenal">
+    <title lang="ru">Собачьи звёзды (2026)</title>
+  </programme>
+  <programme start="20261123110041 +0300" stop="20261123140340 +0300" channel="VideoArsenal">
+    <title lang="ru">Салемские вампиры (1979)</title>
+  </programme>
+  <programme start="20261123140340 +0300" stop="20261123154216 +0300" channel="VideoArsenal">
+    <title lang="ru">Прикрытие (1995)</title>
+  </programme>
+  <programme start="20261123154216 +0300" stop="20261123174718 +0300" channel="VideoArsenal">
+    <title lang="ru">Ничего личного (2009)</title>
+  </programme>
+  <programme start="20261123174718 +0300" stop="20261123192245 +0300" channel="VideoArsenal">
+    <title lang="ru">Призрак (1963)</title>
+  </programme>
+  <programme start="20261123192245 +0300" stop="20261123205801 +0300" channel="VideoArsenal">
+    <title lang="ru">Лепрекон 4- В космосе (1996)</title>
+  </programme>
+  <programme start="20261123205801 +0300" stop="20261123221741 +0300" channel="VideoArsenal">
+    <title lang="ru">Отроки во Вселенной (1974)</title>
+  </programme>
+  <programme start="20261123221741 +0300" stop="20261124004126 +0300" channel="VideoArsenal">
+    <title lang="ru">Сияние (1980)</title>
+  </programme>
+  <programme start="20261124004126 +0300" stop="20261124023136 +0300" channel="VideoArsenal">
+    <title lang="ru">Амстердамский кошмар 2 (2025)</title>
+  </programme>
+  <programme start="20261124023136 +0300" stop="20261124050312 +0300" channel="VideoArsenal">
+    <title lang="ru">Кодекс Данте (2025)</title>
+  </programme>
+  <programme start="20261124050312 +0300" stop="20261124064115 +0300" channel="VideoArsenal">
+    <title lang="ru">Замок Уиджи (2024)</title>
+  </programme>
+  <programme start="20261124064115 +0300" stop="20261124085502 +0300" channel="VideoArsenal">
+    <title lang="ru">Чёрная Вдова (2021)</title>
+  </programme>
+  <programme start="20261124085502 +0300" stop="20261124105524 +0300" channel="VideoArsenal">
+    <title lang="ru">Калейдоскоп ужасов (1982)</title>
+  </programme>
+  <programme start="20261124105524 +0300" stop="20261124124756 +0300" channel="VideoArsenal">
+    <title lang="ru">Левша (2026)</title>
+  </programme>
+  <programme start="20261124124756 +0300" stop="20261124141334 +0300" channel="VideoArsenal">
+    <title lang="ru">Поворотная точка (1952)</title>
+  </programme>
+  <programme start="20261124141334 +0300" stop="20261124154533 +0300" channel="VideoArsenal">
+    <title lang="ru">Бабба Хо-Теп (2002)</title>
+  </programme>
+  <programme start="20261124154533 +0300" stop="20261124171752 +0300" channel="VideoArsenal">
+    <title lang="ru">Натиск (2026)</title>
+  </programme>
+  <programme start="20261124171752 +0300" stop="20261124190244 +0300" channel="VideoArsenal">
+    <title lang="ru">Кэрри 2- Ярость (1999)</title>
   </programme>
 </tv>
