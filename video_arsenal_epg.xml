@@ -3,157 +3,280 @@
   <channel id="VideoArsenal">
     <display-name lang="ru">VideoArsenal</display-name>
   </channel>
-  <programme start="20261204092100 +0300" stop="20261204105155 +0300" channel="VideoArsenal">
-    <title lang="ru">Вой 2- Стирба – Сука-оборотень (1984)</title>
-  </programme>
-  <programme start="20261204105155 +0300" stop="20261204122749 +0300" channel="VideoArsenal">
-    <title lang="ru">Сквозь горизонт (1997)</title>
-  </programme>
-  <programme start="20261204122749 +0300" stop="20261204140035 +0300" channel="VideoArsenal">
-    <title lang="ru">Куджо (1983)</title>
-  </programme>
-  <programme start="20261204140035 +0300" stop="20261204160504 +0300" channel="VideoArsenal">
-    <title lang="ru">Кровь на границе (2025)</title>
-  </programme>
-  <programme start="20261204160504 +0300" stop="20261204171535 +0300" channel="VideoArsenal">
-    <title lang="ru">Поддержка (1949)</title>
-  </programme>
-  <programme start="20261204171535 +0300" stop="20261204184200 +0300" channel="VideoArsenal">
-    <title lang="ru">Джестер 2 (2025)</title>
-  </programme>
-  <programme start="20261204184200 +0300" stop="20261204201154 +0300" channel="VideoArsenal">
-    <title lang="ru">Лепрекон 6- Домой (2003)</title>
-  </programme>
-  <programme start="20261204201154 +0300" stop="20261204220049 +0300" channel="VideoArsenal">
+  <programme start="20261205184300 +0300" stop="20261205203154 +0300" channel="VideoArsenal">
     <title lang="ru">Полимерный Ураган (2017)</title>
   </programme>
-  <programme start="20261204220049 +0300" stop="20261204235046 +0300" channel="VideoArsenal">
+  <programme start="20261205203154 +0300" stop="20261205222152 +0300" channel="VideoArsenal">
     <title lang="ru">Кристина (1983)</title>
   </programme>
-  <programme start="20261204235046 +0300" stop="20261205013520 +0300" channel="VideoArsenal">
+  <programme start="20261205222152 +0300" stop="20261206000625 +0300" channel="VideoArsenal">
     <title lang="ru">Муха 2 (1989)</title>
   </programme>
-  <programme start="20261205013520 +0300" stop="20261205031231 +0300" channel="VideoArsenal">
+  <programme start="20261206000625 +0300" stop="20261206014336 +0300" channel="VideoArsenal">
     <title lang="ru">Вышка 2 (2026)</title>
   </programme>
-  <programme start="20261205031231 +0300" stop="20261205052759 +0300" channel="VideoArsenal">
+  <programme start="20261206014336 +0300" stop="20261206035904 +0300" channel="VideoArsenal">
     <title lang="ru">Заклятие 4- Последний обряд (2025)</title>
   </programme>
-  <programme start="20261205052759 +0300" stop="20261205075233 +0300" channel="VideoArsenal">
+  <programme start="20261206035904 +0300" stop="20261206062405 +0300" channel="VideoArsenal">
+    <title lang="ru">Человек-паук- Новый день (2026)</title>
+  </programme>
+  <programme start="20261206062405 +0300" stop="20261206080824 +0300" channel="VideoArsenal">
+    <title lang="ru">Калейдоскоп ужасов 3 (2006)</title>
+  </programme>
+  <programme start="20261206080824 +0300" stop="20261206093234 +0300" channel="VideoArsenal">
+    <title lang="ru">Франкеншлюха (1990)</title>
+  </programme>
+  <programme start="20261206093234 +0300" stop="20261206105658 +0300" channel="VideoArsenal">
+    <title lang="ru">Подноготная (1958)</title>
+  </programme>
+  <programme start="20261206105658 +0300" stop="20261206125459 +0300" channel="VideoArsenal">
+    <title lang="ru">Апокалипсис Z- Начало конца (2024)</title>
+  </programme>
+  <programme start="20261206125459 +0300" stop="20261206143533 +0300" channel="VideoArsenal">
+    <title lang="ru">Последний звёздный боец (1984)</title>
+  </programme>
+  <programme start="20261206143533 +0300" stop="20261206160623 +0300" channel="VideoArsenal">
+    <title lang="ru">Дар дьявола (1984)</title>
+  </programme>
+  <programme start="20261206160623 +0300" stop="20261206183058 +0300" channel="VideoArsenal">
     <title lang="ru">Казино Рояль (2006)</title>
   </programme>
-  <programme start="20261205075233 +0300" stop="20261205092329 +0300" channel="VideoArsenal">
+  <programme start="20261206183058 +0300" stop="20261206200153 +0300" channel="VideoArsenal">
     <title lang="ru">Вой 2- Стирба – Сука-оборотень (1984)</title>
   </programme>
-  <programme start="20261205092329 +0300" stop="20261205105923 +0300" channel="VideoArsenal">
+  <programme start="20261206200153 +0300" stop="20261206213748 +0300" channel="VideoArsenal">
     <title lang="ru">Сквозь горизонт (1997)</title>
   </programme>
-  <programme start="20261205105923 +0300" stop="20261205123209 +0300" channel="VideoArsenal">
+  <programme start="20261206213748 +0300" stop="20261206231033 +0300" channel="VideoArsenal">
     <title lang="ru">Куджо (1983)</title>
   </programme>
-  <programme start="20261205123209 +0300" stop="20261205143638 +0300" channel="VideoArsenal">
+  <programme start="20261206231033 +0300" stop="20261207011503 +0300" channel="VideoArsenal">
     <title lang="ru">Кровь на границе (2025)</title>
   </programme>
-  <programme start="20261205143638 +0300" stop="20261205154709 +0300" channel="VideoArsenal">
+  <programme start="20261207011503 +0300" stop="20261207022534 +0300" channel="VideoArsenal">
     <title lang="ru">Поддержка (1949)</title>
   </programme>
-  <programme start="20261205154709 +0300" stop="20261205171334 +0300" channel="VideoArsenal">
+  <programme start="20261207022534 +0300" stop="20261207035159 +0300" channel="VideoArsenal">
     <title lang="ru">Джестер 2 (2025)</title>
   </programme>
-  <programme start="20261205171334 +0300" stop="20261205184328 +0300" channel="VideoArsenal">
+  <programme start="20261207035159 +0300" stop="20261207052153 +0300" channel="VideoArsenal">
     <title lang="ru">Лепрекон 6- Домой (2003)</title>
   </programme>
-  <programme start="20261205184328 +0300" stop="20261205203223 +0300" channel="VideoArsenal">
+  <programme start="20261207052153 +0300" stop="20261207071047 +0300" channel="VideoArsenal">
     <title lang="ru">Полимерный Ураган (2017)</title>
   </programme>
-  <programme start="20261205203223 +0300" stop="20261205222220 +0300" channel="VideoArsenal">
+  <programme start="20261207071047 +0300" stop="20261207090045 +0300" channel="VideoArsenal">
     <title lang="ru">Кристина (1983)</title>
   </programme>
-  <programme start="20261205222220 +0300" stop="20261206000654 +0300" channel="VideoArsenal">
+  <programme start="20261207090045 +0300" stop="20261207104519 +0300" channel="VideoArsenal">
     <title lang="ru">Муха 2 (1989)</title>
   </programme>
-  <programme start="20261206000654 +0300" stop="20261206014405 +0300" channel="VideoArsenal">
+  <programme start="20261207104519 +0300" stop="20261207122229 +0300" channel="VideoArsenal">
     <title lang="ru">Вышка 2 (2026)</title>
   </programme>
-  <programme start="20261206014405 +0300" stop="20261206035933 +0300" channel="VideoArsenal">
+  <programme start="20261207122229 +0300" stop="20261207143757 +0300" channel="VideoArsenal">
     <title lang="ru">Заклятие 4- Последний обряд (2025)</title>
   </programme>
-  <programme start="20261206035933 +0300" stop="20261206062407 +0300" channel="VideoArsenal">
+  <programme start="20261207143757 +0300" stop="20261207170258 +0300" channel="VideoArsenal">
+    <title lang="ru">Человек-паук- Новый день (2026)</title>
+  </programme>
+  <programme start="20261207170258 +0300" stop="20261207184717 +0300" channel="VideoArsenal">
+    <title lang="ru">Калейдоскоп ужасов 3 (2006)</title>
+  </programme>
+  <programme start="20261207184717 +0300" stop="20261207201127 +0300" channel="VideoArsenal">
+    <title lang="ru">Франкеншлюха (1990)</title>
+  </programme>
+  <programme start="20261207201127 +0300" stop="20261207213551 +0300" channel="VideoArsenal">
+    <title lang="ru">Подноготная (1958)</title>
+  </programme>
+  <programme start="20261207213551 +0300" stop="20261207233352 +0300" channel="VideoArsenal">
+    <title lang="ru">Апокалипсис Z- Начало конца (2024)</title>
+  </programme>
+  <programme start="20261207233352 +0300" stop="20261208011426 +0300" channel="VideoArsenal">
+    <title lang="ru">Последний звёздный боец (1984)</title>
+  </programme>
+  <programme start="20261208011426 +0300" stop="20261208024516 +0300" channel="VideoArsenal">
+    <title lang="ru">Дар дьявола (1984)</title>
+  </programme>
+  <programme start="20261208024516 +0300" stop="20261208050951 +0300" channel="VideoArsenal">
     <title lang="ru">Казино Рояль (2006)</title>
   </programme>
-  <programme start="20261206062407 +0300" stop="20261206075503 +0300" channel="VideoArsenal">
+  <programme start="20261208050951 +0300" stop="20261208064046 +0300" channel="VideoArsenal">
     <title lang="ru">Вой 2- Стирба – Сука-оборотень (1984)</title>
   </programme>
-  <programme start="20261206075503 +0300" stop="20261206093057 +0300" channel="VideoArsenal">
+  <programme start="20261208064046 +0300" stop="20261208081641 +0300" channel="VideoArsenal">
     <title lang="ru">Сквозь горизонт (1997)</title>
   </programme>
-  <programme start="20261206093057 +0300" stop="20261206110343 +0300" channel="VideoArsenal">
+  <programme start="20261208081641 +0300" stop="20261208094926 +0300" channel="VideoArsenal">
     <title lang="ru">Куджо (1983)</title>
   </programme>
-  <programme start="20261206110343 +0300" stop="20261206130812 +0300" channel="VideoArsenal">
+  <programme start="20261208094926 +0300" stop="20261208115356 +0300" channel="VideoArsenal">
     <title lang="ru">Кровь на границе (2025)</title>
   </programme>
-  <programme start="20261206130812 +0300" stop="20261206141843 +0300" channel="VideoArsenal">
+  <programme start="20261208115356 +0300" stop="20261208130427 +0300" channel="VideoArsenal">
     <title lang="ru">Поддержка (1949)</title>
   </programme>
-  <programme start="20261206141843 +0300" stop="20261206154508 +0300" channel="VideoArsenal">
+  <programme start="20261208130427 +0300" stop="20261208143052 +0300" channel="VideoArsenal">
     <title lang="ru">Джестер 2 (2025)</title>
   </programme>
-  <programme start="20261206154508 +0300" stop="20261206171502 +0300" channel="VideoArsenal">
+  <programme start="20261208143052 +0300" stop="20261208160046 +0300" channel="VideoArsenal">
     <title lang="ru">Лепрекон 6- Домой (2003)</title>
   </programme>
-  <programme start="20261206171502 +0300" stop="20261206190357 +0300" channel="VideoArsenal">
+  <programme start="20261208160046 +0300" stop="20261208174940 +0300" channel="VideoArsenal">
     <title lang="ru">Полимерный Ураган (2017)</title>
   </programme>
-  <programme start="20261206190357 +0300" stop="20261206205354 +0300" channel="VideoArsenal">
+  <programme start="20261208174940 +0300" stop="20261208193938 +0300" channel="VideoArsenal">
     <title lang="ru">Кристина (1983)</title>
   </programme>
-  <programme start="20261206205354 +0300" stop="20261206223828 +0300" channel="VideoArsenal">
+  <programme start="20261208193938 +0300" stop="20261208212412 +0300" channel="VideoArsenal">
     <title lang="ru">Муха 2 (1989)</title>
   </programme>
-  <programme start="20261206223828 +0300" stop="20261207001539 +0300" channel="VideoArsenal">
+  <programme start="20261208212412 +0300" stop="20261208230123 +0300" channel="VideoArsenal">
     <title lang="ru">Вышка 2 (2026)</title>
   </programme>
-  <programme start="20261207001539 +0300" stop="20261207023107 +0300" channel="VideoArsenal">
+  <programme start="20261208230123 +0300" stop="20261209011650 +0300" channel="VideoArsenal">
     <title lang="ru">Заклятие 4- Последний обряд (2025)</title>
   </programme>
-  <programme start="20261207023107 +0300" stop="20261207045541 +0300" channel="VideoArsenal">
+  <programme start="20261209011650 +0300" stop="20261209034151 +0300" channel="VideoArsenal">
+    <title lang="ru">Человек-паук- Новый день (2026)</title>
+  </programme>
+  <programme start="20261209034151 +0300" stop="20261209052610 +0300" channel="VideoArsenal">
+    <title lang="ru">Калейдоскоп ужасов 3 (2006)</title>
+  </programme>
+  <programme start="20261209052610 +0300" stop="20261209065021 +0300" channel="VideoArsenal">
+    <title lang="ru">Франкеншлюха (1990)</title>
+  </programme>
+  <programme start="20261209065021 +0300" stop="20261209081444 +0300" channel="VideoArsenal">
+    <title lang="ru">Подноготная (1958)</title>
+  </programme>
+  <programme start="20261209081444 +0300" stop="20261209101245 +0300" channel="VideoArsenal">
+    <title lang="ru">Апокалипсис Z- Начало конца (2024)</title>
+  </programme>
+  <programme start="20261209101245 +0300" stop="20261209115319 +0300" channel="VideoArsenal">
+    <title lang="ru">Последний звёздный боец (1984)</title>
+  </programme>
+  <programme start="20261209115319 +0300" stop="20261209132410 +0300" channel="VideoArsenal">
+    <title lang="ru">Дар дьявола (1984)</title>
+  </programme>
+  <programme start="20261209132410 +0300" stop="20261209154844 +0300" channel="VideoArsenal">
     <title lang="ru">Казино Рояль (2006)</title>
   </programme>
-  <programme start="20261207045541 +0300" stop="20261207062637 +0300" channel="VideoArsenal">
+  <programme start="20261209154844 +0300" stop="20261209171939 +0300" channel="VideoArsenal">
     <title lang="ru">Вой 2- Стирба – Сука-оборотень (1984)</title>
   </programme>
-  <programme start="20261207062637 +0300" stop="20261207080231 +0300" channel="VideoArsenal">
+  <programme start="20261209171939 +0300" stop="20261209185534 +0300" channel="VideoArsenal">
     <title lang="ru">Сквозь горизонт (1997)</title>
   </programme>
-  <programme start="20261207080231 +0300" stop="20261207093517 +0300" channel="VideoArsenal">
+  <programme start="20261209185534 +0300" stop="20261209202819 +0300" channel="VideoArsenal">
     <title lang="ru">Куджо (1983)</title>
   </programme>
-  <programme start="20261207093517 +0300" stop="20261207113946 +0300" channel="VideoArsenal">
+  <programme start="20261209202819 +0300" stop="20261209223249 +0300" channel="VideoArsenal">
     <title lang="ru">Кровь на границе (2025)</title>
   </programme>
-  <programme start="20261207113946 +0300" stop="20261207125017 +0300" channel="VideoArsenal">
+  <programme start="20261209223249 +0300" stop="20261209234320 +0300" channel="VideoArsenal">
     <title lang="ru">Поддержка (1949)</title>
   </programme>
-  <programme start="20261207125017 +0300" stop="20261207141642 +0300" channel="VideoArsenal">
+  <programme start="20261209234320 +0300" stop="20261210010945 +0300" channel="VideoArsenal">
     <title lang="ru">Джестер 2 (2025)</title>
   </programme>
-  <programme start="20261207141642 +0300" stop="20261207154636 +0300" channel="VideoArsenal">
+  <programme start="20261210010945 +0300" stop="20261210023939 +0300" channel="VideoArsenal">
     <title lang="ru">Лепрекон 6- Домой (2003)</title>
   </programme>
-  <programme start="20261207154636 +0300" stop="20261207173531 +0300" channel="VideoArsenal">
+  <programme start="20261210023939 +0300" stop="20261210042833 +0300" channel="VideoArsenal">
     <title lang="ru">Полимерный Ураган (2017)</title>
   </programme>
-  <programme start="20261207173531 +0300" stop="20261207192528 +0300" channel="VideoArsenal">
+  <programme start="20261210042833 +0300" stop="20261210061831 +0300" channel="VideoArsenal">
     <title lang="ru">Кристина (1983)</title>
   </programme>
-  <programme start="20261207192528 +0300" stop="20261207211002 +0300" channel="VideoArsenal">
+  <programme start="20261210061831 +0300" stop="20261210080305 +0300" channel="VideoArsenal">
     <title lang="ru">Муха 2 (1989)</title>
   </programme>
-  <programme start="20261207211002 +0300" stop="20261207224713 +0300" channel="VideoArsenal">
+  <programme start="20261210080305 +0300" stop="20261210094016 +0300" channel="VideoArsenal">
     <title lang="ru">Вышка 2 (2026)</title>
   </programme>
-  <programme start="20261207224713 +0300" stop="20261208010241 +0300" channel="VideoArsenal">
+  <programme start="20261210094016 +0300" stop="20261210115543 +0300" channel="VideoArsenal">
     <title lang="ru">Заклятие 4- Последний обряд (2025)</title>
+  </programme>
+  <programme start="20261210115543 +0300" stop="20261210142044 +0300" channel="VideoArsenal">
+    <title lang="ru">Человек-паук- Новый день (2026)</title>
+  </programme>
+  <programme start="20261210142044 +0300" stop="20261210160503 +0300" channel="VideoArsenal">
+    <title lang="ru">Калейдоскоп ужасов 3 (2006)</title>
+  </programme>
+  <programme start="20261210160503 +0300" stop="20261210172914 +0300" channel="VideoArsenal">
+    <title lang="ru">Франкеншлюха (1990)</title>
+  </programme>
+  <programme start="20261210172914 +0300" stop="20261210185337 +0300" channel="VideoArsenal">
+    <title lang="ru">Подноготная (1958)</title>
+  </programme>
+  <programme start="20261210185337 +0300" stop="20261210205138 +0300" channel="VideoArsenal">
+    <title lang="ru">Апокалипсис Z- Начало конца (2024)</title>
+  </programme>
+  <programme start="20261210205138 +0300" stop="20261210223213 +0300" channel="VideoArsenal">
+    <title lang="ru">Последний звёздный боец (1984)</title>
+  </programme>
+  <programme start="20261210223213 +0300" stop="20261211000303 +0300" channel="VideoArsenal">
+    <title lang="ru">Дар дьявола (1984)</title>
+  </programme>
+  <programme start="20261211000303 +0300" stop="20261211022737 +0300" channel="VideoArsenal">
+    <title lang="ru">Казино Рояль (2006)</title>
+  </programme>
+  <programme start="20261211022737 +0300" stop="20261211035833 +0300" channel="VideoArsenal">
+    <title lang="ru">Вой 2- Стирба – Сука-оборотень (1984)</title>
+  </programme>
+  <programme start="20261211035833 +0300" stop="20261211053427 +0300" channel="VideoArsenal">
+    <title lang="ru">Сквозь горизонт (1997)</title>
+  </programme>
+  <programme start="20261211053427 +0300" stop="20261211070712 +0300" channel="VideoArsenal">
+    <title lang="ru">Куджо (1983)</title>
+  </programme>
+  <programme start="20261211070712 +0300" stop="20261211091142 +0300" channel="VideoArsenal">
+    <title lang="ru">Кровь на границе (2025)</title>
+  </programme>
+  <programme start="20261211091142 +0300" stop="20261211102213 +0300" channel="VideoArsenal">
+    <title lang="ru">Поддержка (1949)</title>
+  </programme>
+  <programme start="20261211102213 +0300" stop="20261211114838 +0300" channel="VideoArsenal">
+    <title lang="ru">Джестер 2 (2025)</title>
+  </programme>
+  <programme start="20261211114838 +0300" stop="20261211131832 +0300" channel="VideoArsenal">
+    <title lang="ru">Лепрекон 6- Домой (2003)</title>
+  </programme>
+  <programme start="20261211131832 +0300" stop="20261211150727 +0300" channel="VideoArsenal">
+    <title lang="ru">Полимерный Ураган (2017)</title>
+  </programme>
+  <programme start="20261211150727 +0300" stop="20261211165724 +0300" channel="VideoArsenal">
+    <title lang="ru">Кристина (1983)</title>
+  </programme>
+  <programme start="20261211165724 +0300" stop="20261211184158 +0300" channel="VideoArsenal">
+    <title lang="ru">Муха 2 (1989)</title>
+  </programme>
+  <programme start="20261211184158 +0300" stop="20261211201909 +0300" channel="VideoArsenal">
+    <title lang="ru">Вышка 2 (2026)</title>
+  </programme>
+  <programme start="20261211201909 +0300" stop="20261211223437 +0300" channel="VideoArsenal">
+    <title lang="ru">Заклятие 4- Последний обряд (2025)</title>
+  </programme>
+  <programme start="20261211223437 +0300" stop="20261212005937 +0300" channel="VideoArsenal">
+    <title lang="ru">Человек-паук- Новый день (2026)</title>
+  </programme>
+  <programme start="20261212005937 +0300" stop="20261212024356 +0300" channel="VideoArsenal">
+    <title lang="ru">Калейдоскоп ужасов 3 (2006)</title>
+  </programme>
+  <programme start="20261212024356 +0300" stop="20261212040807 +0300" channel="VideoArsenal">
+    <title lang="ru">Франкеншлюха (1990)</title>
+  </programme>
+  <programme start="20261212040807 +0300" stop="20261212053230 +0300" channel="VideoArsenal">
+    <title lang="ru">Подноготная (1958)</title>
+  </programme>
+  <programme start="20261212053230 +0300" stop="20261212073032 +0300" channel="VideoArsenal">
+    <title lang="ru">Апокалипсис Z- Начало конца (2024)</title>
+  </programme>
+  <programme start="20261212073032 +0300" stop="20261212091106 +0300" channel="VideoArsenal">
+    <title lang="ru">Последний звёздный боец (1984)</title>
+  </programme>
+  <programme start="20261212091106 +0300" stop="20261212104156 +0300" channel="VideoArsenal">
+    <title lang="ru">Дар дьявола (1984)</title>
   </programme>
 </tv>
