@@ -3,169 +3,340 @@
   <channel id="VideoArsenal">
     <display-name lang="ru">VideoArsenal</display-name>
   </channel>
-  <programme start="20261211091100 +0300" stop="20261211102130 +0300" channel="VideoArsenal">
-    <title lang="ru">Поддержка (1949)</title>
-  </programme>
-  <programme start="20261211102130 +0300" stop="20261211114755 +0300" channel="VideoArsenal">
-    <title lang="ru">Джестер 2 (2025)</title>
-  </programme>
-  <programme start="20261211114755 +0300" stop="20261211131749 +0300" channel="VideoArsenal">
-    <title lang="ru">Лепрекон 6- Домой (2003)</title>
-  </programme>
-  <programme start="20261211131749 +0300" stop="20261211150644 +0300" channel="VideoArsenal">
-    <title lang="ru">Полимерный Ураган (2017)</title>
-  </programme>
-  <programme start="20261211150644 +0300" stop="20261211165642 +0300" channel="VideoArsenal">
-    <title lang="ru">Кристина (1983)</title>
-  </programme>
-  <programme start="20261211165642 +0300" stop="20261211184115 +0300" channel="VideoArsenal">
-    <title lang="ru">Муха 2 (1989)</title>
-  </programme>
-  <programme start="20261211184115 +0300" stop="20261211201826 +0300" channel="VideoArsenal">
-    <title lang="ru">Вышка 2 (2026)</title>
-  </programme>
-  <programme start="20261211201826 +0300" stop="20261211223354 +0300" channel="VideoArsenal">
-    <title lang="ru">Заклятие 4- Последний обряд (2025)</title>
-  </programme>
-  <programme start="20261211223354 +0300" stop="20261212005855 +0300" channel="VideoArsenal">
-    <title lang="ru">Человек-паук- Новый день (2026)</title>
-  </programme>
-  <programme start="20261212005855 +0300" stop="20261212024314 +0300" channel="VideoArsenal">
-    <title lang="ru">Калейдоскоп ужасов 3 (2006)</title>
-  </programme>
-  <programme start="20261212024314 +0300" stop="20261212040724 +0300" channel="VideoArsenal">
-    <title lang="ru">Франкеншлюха (1990)</title>
-  </programme>
-  <programme start="20261212040724 +0300" stop="20261212053148 +0300" channel="VideoArsenal">
-    <title lang="ru">Подноготная (1958)</title>
-  </programme>
-  <programme start="20261212053148 +0300" stop="20261212072949 +0300" channel="VideoArsenal">
-    <title lang="ru">Апокалипсис Z- Начало конца (2024)</title>
-  </programme>
-  <programme start="20261212072949 +0300" stop="20261212091023 +0300" channel="VideoArsenal">
-    <title lang="ru">Последний звёздный боец (1984)</title>
-  </programme>
-  <programme start="20261212091023 +0300" stop="20261212104113 +0300" channel="VideoArsenal">
-    <title lang="ru">Дар дьявола (1984)</title>
-  </programme>
-  <programme start="20261212104113 +0300" stop="20261212122728 +0300" channel="VideoArsenal">
-    <title lang="ru">Квант милосердия (2008)</title>
-  </programme>
-  <programme start="20261212122728 +0300" stop="20261212140541 +0300" channel="VideoArsenal">
-    <title lang="ru">Вой 3 (1987)</title>
-  </programme>
-  <programme start="20261212140541 +0300" stop="20261212161217 +0300" channel="VideoArsenal">
-    <title lang="ru">Парк Юрского периода (1993)</title>
-  </programme>
-  <programme start="20261212161217 +0300" stop="20261212174429 +0300" channel="VideoArsenal">
-    <title lang="ru">Дети кукурузы (1984)</title>
-  </programme>
-  <programme start="20261212174429 +0300" stop="20261212191338 +0300" channel="VideoArsenal">
-    <title lang="ru">Кит-убийца (2026)</title>
-  </programme>
-  <programme start="20261212191338 +0300" stop="20261212205443 +0300" channel="VideoArsenal">
-    <title lang="ru">Зверь (2026)</title>
-  </programme>
-  <programme start="20261212205443 +0300" stop="20261212221220 +0300" channel="VideoArsenal">
-    <title lang="ru">Арахнид (2026)</title>
-  </programme>
-  <programme start="20261212221220 +0300" stop="20261212234515 +0300" channel="VideoArsenal">
-    <title lang="ru">Лепрекон возвращается (2018)</title>
-  </programme>
-  <programme start="20261212234515 +0300" stop="20261213013250 +0300" channel="VideoArsenal">
+  <programme start="20261214091600 +0300" stop="20261214110334 +0300" channel="VideoArsenal">
     <title lang="ru">Лило и Стич (2025)</title>
   </programme>
-  <programme start="20261213013250 +0300" stop="20261213032656 +0300" channel="VideoArsenal">
+  <programme start="20261214110334 +0300" stop="20261214125740 +0300" channel="VideoArsenal">
     <title lang="ru">Порождающая огонь (1984)</title>
   </programme>
-  <programme start="20261213032656 +0300" stop="20261213051310 +0300" channel="VideoArsenal">
+  <programme start="20261214125740 +0300" stop="20261214144610 +0300" channel="VideoArsenal">
+    <title lang="ru">Нечто (1982)</title>
+  </programme>
+  <programme start="20261214144610 +0300" stop="20261214161323 +0300" channel="VideoArsenal">
+    <title lang="ru">Бегунья (2021)</title>
+  </programme>
+  <programme start="20261214161323 +0300" stop="20261214174211 +0300" channel="VideoArsenal">
+    <title lang="ru">Гробовщик (1988)</title>
+  </programme>
+  <programme start="20261214174211 +0300" stop="20261214193824 +0300" channel="VideoArsenal">
+    <title lang="ru">Клара и солнце (2026)</title>
+  </programme>
+  <programme start="20261214193824 +0300" stop="20261214211321 +0300" channel="VideoArsenal">
+    <title lang="ru">Серебряная пуля (1985)</title>
+  </programme>
+  <programme start="20261214211321 +0300" stop="20261214230030 +0300" channel="VideoArsenal">
+    <title lang="ru">Клетка (2000)</title>
+  </programme>
+  <programme start="20261214230030 +0300" stop="20261215002453 +0300" channel="VideoArsenal">
+    <title lang="ru">Синтетика (2026)</title>
+  </programme>
+  <programme start="20261215002453 +0300" stop="20261215022254 +0300" channel="VideoArsenal">
+    <title lang="ru">Апокалипсис Z- Новый мир (2026)</title>
+  </programme>
+  <programme start="20261215022254 +0300" stop="20261215041123 +0300" channel="VideoArsenal">
+    <title lang="ru">Клэйфейс (2026)</title>
+  </programme>
+  <programme start="20261215041123 +0300" stop="20261215054559 +0300" channel="VideoArsenal">
+    <title lang="ru">Кошачий глаз (1985)</title>
+  </programme>
+  <programme start="20261215054559 +0300" stop="20261215073213 +0300" channel="VideoArsenal">
     <title lang="ru">Квант милосердия (2008)</title>
   </programme>
-  <programme start="20261213051310 +0300" stop="20261213065123 +0300" channel="VideoArsenal">
+  <programme start="20261215073213 +0300" stop="20261215091026 +0300" channel="VideoArsenal">
     <title lang="ru">Вой 3 (1987)</title>
   </programme>
-  <programme start="20261213065123 +0300" stop="20261213085800 +0300" channel="VideoArsenal">
+  <programme start="20261215091026 +0300" stop="20261215111703 +0300" channel="VideoArsenal">
     <title lang="ru">Парк Юрского периода (1993)</title>
   </programme>
-  <programme start="20261213085800 +0300" stop="20261213103011 +0300" channel="VideoArsenal">
+  <programme start="20261215111703 +0300" stop="20261215124914 +0300" channel="VideoArsenal">
     <title lang="ru">Дети кукурузы (1984)</title>
   </programme>
-  <programme start="20261213103011 +0300" stop="20261213115920 +0300" channel="VideoArsenal">
+  <programme start="20261215124914 +0300" stop="20261215141823 +0300" channel="VideoArsenal">
     <title lang="ru">Кит-убийца (2026)</title>
   </programme>
-  <programme start="20261213115920 +0300" stop="20261213134025 +0300" channel="VideoArsenal">
+  <programme start="20261215141823 +0300" stop="20261215155928 +0300" channel="VideoArsenal">
     <title lang="ru">Зверь (2026)</title>
   </programme>
-  <programme start="20261213134025 +0300" stop="20261213145802 +0300" channel="VideoArsenal">
+  <programme start="20261215155928 +0300" stop="20261215171705 +0300" channel="VideoArsenal">
     <title lang="ru">Арахнид (2026)</title>
   </programme>
-  <programme start="20261213145802 +0300" stop="20261213163058 +0300" channel="VideoArsenal">
+  <programme start="20261215171705 +0300" stop="20261215185001 +0300" channel="VideoArsenal">
     <title lang="ru">Лепрекон возвращается (2018)</title>
   </programme>
-  <programme start="20261213163058 +0300" stop="20261213181832 +0300" channel="VideoArsenal">
+  <programme start="20261215185001 +0300" stop="20261215203735 +0300" channel="VideoArsenal">
     <title lang="ru">Лило и Стич (2025)</title>
   </programme>
-  <programme start="20261213181832 +0300" stop="20261213201238 +0300" channel="VideoArsenal">
+  <programme start="20261215203735 +0300" stop="20261215223141 +0300" channel="VideoArsenal">
     <title lang="ru">Порождающая огонь (1984)</title>
   </programme>
-  <programme start="20261213201238 +0300" stop="20261213215852 +0300" channel="VideoArsenal">
+  <programme start="20261215223141 +0300" stop="20261216002011 +0300" channel="VideoArsenal">
+    <title lang="ru">Нечто (1982)</title>
+  </programme>
+  <programme start="20261216002011 +0300" stop="20261216014725 +0300" channel="VideoArsenal">
+    <title lang="ru">Бегунья (2021)</title>
+  </programme>
+  <programme start="20261216014725 +0300" stop="20261216031613 +0300" channel="VideoArsenal">
+    <title lang="ru">Гробовщик (1988)</title>
+  </programme>
+  <programme start="20261216031613 +0300" stop="20261216051226 +0300" channel="VideoArsenal">
+    <title lang="ru">Клара и солнце (2026)</title>
+  </programme>
+  <programme start="20261216051226 +0300" stop="20261216064723 +0300" channel="VideoArsenal">
+    <title lang="ru">Серебряная пуля (1985)</title>
+  </programme>
+  <programme start="20261216064723 +0300" stop="20261216083432 +0300" channel="VideoArsenal">
+    <title lang="ru">Клетка (2000)</title>
+  </programme>
+  <programme start="20261216083432 +0300" stop="20261216095855 +0300" channel="VideoArsenal">
+    <title lang="ru">Синтетика (2026)</title>
+  </programme>
+  <programme start="20261216095855 +0300" stop="20261216115655 +0300" channel="VideoArsenal">
+    <title lang="ru">Апокалипсис Z- Новый мир (2026)</title>
+  </programme>
+  <programme start="20261216115655 +0300" stop="20261216134525 +0300" channel="VideoArsenal">
+    <title lang="ru">Клэйфейс (2026)</title>
+  </programme>
+  <programme start="20261216134525 +0300" stop="20261216152000 +0300" channel="VideoArsenal">
+    <title lang="ru">Кошачий глаз (1985)</title>
+  </programme>
+  <programme start="20261216152000 +0300" stop="20261216170614 +0300" channel="VideoArsenal">
     <title lang="ru">Квант милосердия (2008)</title>
   </programme>
-  <programme start="20261213215852 +0300" stop="20261213233706 +0300" channel="VideoArsenal">
+  <programme start="20261216170614 +0300" stop="20261216184428 +0300" channel="VideoArsenal">
     <title lang="ru">Вой 3 (1987)</title>
   </programme>
-  <programme start="20261213233706 +0300" stop="20261214014342 +0300" channel="VideoArsenal">
+  <programme start="20261216184428 +0300" stop="20261216205104 +0300" channel="VideoArsenal">
     <title lang="ru">Парк Юрского периода (1993)</title>
   </programme>
-  <programme start="20261214014342 +0300" stop="20261214031554 +0300" channel="VideoArsenal">
+  <programme start="20261216205104 +0300" stop="20261216222316 +0300" channel="VideoArsenal">
     <title lang="ru">Дети кукурузы (1984)</title>
   </programme>
-  <programme start="20261214031554 +0300" stop="20261214044502 +0300" channel="VideoArsenal">
+  <programme start="20261216222316 +0300" stop="20261216235225 +0300" channel="VideoArsenal">
     <title lang="ru">Кит-убийца (2026)</title>
   </programme>
-  <programme start="20261214044502 +0300" stop="20261214062608 +0300" channel="VideoArsenal">
+  <programme start="20261216235225 +0300" stop="20261217013330 +0300" channel="VideoArsenal">
     <title lang="ru">Зверь (2026)</title>
   </programme>
-  <programme start="20261214062608 +0300" stop="20261214074344 +0300" channel="VideoArsenal">
+  <programme start="20261217013330 +0300" stop="20261217025107 +0300" channel="VideoArsenal">
     <title lang="ru">Арахнид (2026)</title>
   </programme>
-  <programme start="20261214074344 +0300" stop="20261214091640 +0300" channel="VideoArsenal">
+  <programme start="20261217025107 +0300" stop="20261217042402 +0300" channel="VideoArsenal">
     <title lang="ru">Лепрекон возвращается (2018)</title>
   </programme>
-  <programme start="20261214091640 +0300" stop="20261214110415 +0300" channel="VideoArsenal">
+  <programme start="20261217042402 +0300" stop="20261217061137 +0300" channel="VideoArsenal">
     <title lang="ru">Лило и Стич (2025)</title>
   </programme>
-  <programme start="20261214110415 +0300" stop="20261214125820 +0300" channel="VideoArsenal">
+  <programme start="20261217061137 +0300" stop="20261217080543 +0300" channel="VideoArsenal">
     <title lang="ru">Порождающая огонь (1984)</title>
   </programme>
-  <programme start="20261214125820 +0300" stop="20261214144435 +0300" channel="VideoArsenal">
+  <programme start="20261217080543 +0300" stop="20261217095413 +0300" channel="VideoArsenal">
+    <title lang="ru">Нечто (1982)</title>
+  </programme>
+  <programme start="20261217095413 +0300" stop="20261217112126 +0300" channel="VideoArsenal">
+    <title lang="ru">Бегунья (2021)</title>
+  </programme>
+  <programme start="20261217112126 +0300" stop="20261217125014 +0300" channel="VideoArsenal">
+    <title lang="ru">Гробовщик (1988)</title>
+  </programme>
+  <programme start="20261217125014 +0300" stop="20261217144627 +0300" channel="VideoArsenal">
+    <title lang="ru">Клара и солнце (2026)</title>
+  </programme>
+  <programme start="20261217144627 +0300" stop="20261217162124 +0300" channel="VideoArsenal">
+    <title lang="ru">Серебряная пуля (1985)</title>
+  </programme>
+  <programme start="20261217162124 +0300" stop="20261217180833 +0300" channel="VideoArsenal">
+    <title lang="ru">Клетка (2000)</title>
+  </programme>
+  <programme start="20261217180833 +0300" stop="20261217193256 +0300" channel="VideoArsenal">
+    <title lang="ru">Синтетика (2026)</title>
+  </programme>
+  <programme start="20261217193256 +0300" stop="20261217213057 +0300" channel="VideoArsenal">
+    <title lang="ru">Апокалипсис Z- Новый мир (2026)</title>
+  </programme>
+  <programme start="20261217213057 +0300" stop="20261217231926 +0300" channel="VideoArsenal">
+    <title lang="ru">Клэйфейс (2026)</title>
+  </programme>
+  <programme start="20261217231926 +0300" stop="20261218005402 +0300" channel="VideoArsenal">
+    <title lang="ru">Кошачий глаз (1985)</title>
+  </programme>
+  <programme start="20261218005402 +0300" stop="20261218024016 +0300" channel="VideoArsenal">
     <title lang="ru">Квант милосердия (2008)</title>
   </programme>
-  <programme start="20261214144435 +0300" stop="20261214162248 +0300" channel="VideoArsenal">
+  <programme start="20261218024016 +0300" stop="20261218041829 +0300" channel="VideoArsenal">
     <title lang="ru">Вой 3 (1987)</title>
   </programme>
-  <programme start="20261214162248 +0300" stop="20261214182925 +0300" channel="VideoArsenal">
+  <programme start="20261218041829 +0300" stop="20261218062506 +0300" channel="VideoArsenal">
     <title lang="ru">Парк Юрского периода (1993)</title>
   </programme>
-  <programme start="20261214182925 +0300" stop="20261214200136 +0300" channel="VideoArsenal">
+  <programme start="20261218062506 +0300" stop="20261218075717 +0300" channel="VideoArsenal">
     <title lang="ru">Дети кукурузы (1984)</title>
   </programme>
-  <programme start="20261214200136 +0300" stop="20261214213045 +0300" channel="VideoArsenal">
+  <programme start="20261218075717 +0300" stop="20261218092626 +0300" channel="VideoArsenal">
     <title lang="ru">Кит-убийца (2026)</title>
   </programme>
-  <programme start="20261214213045 +0300" stop="20261214231150 +0300" channel="VideoArsenal">
+  <programme start="20261218092626 +0300" stop="20261218110731 +0300" channel="VideoArsenal">
     <title lang="ru">Зверь (2026)</title>
   </programme>
-  <programme start="20261214231150 +0300" stop="20261215002927 +0300" channel="VideoArsenal">
+  <programme start="20261218110731 +0300" stop="20261218122508 +0300" channel="VideoArsenal">
     <title lang="ru">Арахнид (2026)</title>
   </programme>
-  <programme start="20261215002927 +0300" stop="20261215020223 +0300" channel="VideoArsenal">
+  <programme start="20261218122508 +0300" stop="20261218135804 +0300" channel="VideoArsenal">
     <title lang="ru">Лепрекон возвращается (2018)</title>
   </programme>
-  <programme start="20261215020223 +0300" stop="20261215034957 +0300" channel="VideoArsenal">
+  <programme start="20261218135804 +0300" stop="20261218154538 +0300" channel="VideoArsenal">
     <title lang="ru">Лило и Стич (2025)</title>
   </programme>
-  <programme start="20261215034957 +0300" stop="20261215054403 +0300" channel="VideoArsenal">
+  <programme start="20261218154538 +0300" stop="20261218173944 +0300" channel="VideoArsenal">
     <title lang="ru">Порождающая огонь (1984)</title>
+  </programme>
+  <programme start="20261218173944 +0300" stop="20261218192814 +0300" channel="VideoArsenal">
+    <title lang="ru">Нечто (1982)</title>
+  </programme>
+  <programme start="20261218192814 +0300" stop="20261218205528 +0300" channel="VideoArsenal">
+    <title lang="ru">Бегунья (2021)</title>
+  </programme>
+  <programme start="20261218205528 +0300" stop="20261218222416 +0300" channel="VideoArsenal">
+    <title lang="ru">Гробовщик (1988)</title>
+  </programme>
+  <programme start="20261218222416 +0300" stop="20261219002029 +0300" channel="VideoArsenal">
+    <title lang="ru">Клара и солнце (2026)</title>
+  </programme>
+  <programme start="20261219002029 +0300" stop="20261219015525 +0300" channel="VideoArsenal">
+    <title lang="ru">Серебряная пуля (1985)</title>
+  </programme>
+  <programme start="20261219015525 +0300" stop="20261219034234 +0300" channel="VideoArsenal">
+    <title lang="ru">Клетка (2000)</title>
+  </programme>
+  <programme start="20261219034234 +0300" stop="20261219050658 +0300" channel="VideoArsenal">
+    <title lang="ru">Синтетика (2026)</title>
+  </programme>
+  <programme start="20261219050658 +0300" stop="20261219070458 +0300" channel="VideoArsenal">
+    <title lang="ru">Апокалипсис Z- Новый мир (2026)</title>
+  </programme>
+  <programme start="20261219070458 +0300" stop="20261219085327 +0300" channel="VideoArsenal">
+    <title lang="ru">Клэйфейс (2026)</title>
+  </programme>
+  <programme start="20261219085327 +0300" stop="20261219102803 +0300" channel="VideoArsenal">
+    <title lang="ru">Кошачий глаз (1985)</title>
+  </programme>
+  <programme start="20261219102803 +0300" stop="20261219121417 +0300" channel="VideoArsenal">
+    <title lang="ru">Квант милосердия (2008)</title>
+  </programme>
+  <programme start="20261219121417 +0300" stop="20261219135231 +0300" channel="VideoArsenal">
+    <title lang="ru">Вой 3 (1987)</title>
+  </programme>
+  <programme start="20261219135231 +0300" stop="20261219155907 +0300" channel="VideoArsenal">
+    <title lang="ru">Парк Юрского периода (1993)</title>
+  </programme>
+  <programme start="20261219155907 +0300" stop="20261219173118 +0300" channel="VideoArsenal">
+    <title lang="ru">Дети кукурузы (1984)</title>
+  </programme>
+  <programme start="20261219173118 +0300" stop="20261219190027 +0300" channel="VideoArsenal">
+    <title lang="ru">Кит-убийца (2026)</title>
+  </programme>
+  <programme start="20261219190027 +0300" stop="20261219204133 +0300" channel="VideoArsenal">
+    <title lang="ru">Зверь (2026)</title>
+  </programme>
+  <programme start="20261219204133 +0300" stop="20261219215909 +0300" channel="VideoArsenal">
+    <title lang="ru">Арахнид (2026)</title>
+  </programme>
+  <programme start="20261219215909 +0300" stop="20261219233205 +0300" channel="VideoArsenal">
+    <title lang="ru">Лепрекон возвращается (2018)</title>
+  </programme>
+  <programme start="20261219233205 +0300" stop="20261220011940 +0300" channel="VideoArsenal">
+    <title lang="ru">Лило и Стич (2025)</title>
+  </programme>
+  <programme start="20261220011940 +0300" stop="20261220031345 +0300" channel="VideoArsenal">
+    <title lang="ru">Порождающая огонь (1984)</title>
+  </programme>
+  <programme start="20261220031345 +0300" stop="20261220050216 +0300" channel="VideoArsenal">
+    <title lang="ru">Нечто (1982)</title>
+  </programme>
+  <programme start="20261220050216 +0300" stop="20261220062929 +0300" channel="VideoArsenal">
+    <title lang="ru">Бегунья (2021)</title>
+  </programme>
+  <programme start="20261220062929 +0300" stop="20261220075817 +0300" channel="VideoArsenal">
+    <title lang="ru">Гробовщик (1988)</title>
+  </programme>
+  <programme start="20261220075817 +0300" stop="20261220095430 +0300" channel="VideoArsenal">
+    <title lang="ru">Клара и солнце (2026)</title>
+  </programme>
+  <programme start="20261220095430 +0300" stop="20261220112927 +0300" channel="VideoArsenal">
+    <title lang="ru">Серебряная пуля (1985)</title>
+  </programme>
+  <programme start="20261220112927 +0300" stop="20261220131636 +0300" channel="VideoArsenal">
+    <title lang="ru">Клетка (2000)</title>
+  </programme>
+  <programme start="20261220131636 +0300" stop="20261220144059 +0300" channel="VideoArsenal">
+    <title lang="ru">Синтетика (2026)</title>
+  </programme>
+  <programme start="20261220144059 +0300" stop="20261220163859 +0300" channel="VideoArsenal">
+    <title lang="ru">Апокалипсис Z- Новый мир (2026)</title>
+  </programme>
+  <programme start="20261220163859 +0300" stop="20261220182729 +0300" channel="VideoArsenal">
+    <title lang="ru">Клэйфейс (2026)</title>
+  </programme>
+  <programme start="20261220182729 +0300" stop="20261220200204 +0300" channel="VideoArsenal">
+    <title lang="ru">Кошачий глаз (1985)</title>
+  </programme>
+  <programme start="20261220200204 +0300" stop="20261220214819 +0300" channel="VideoArsenal">
+    <title lang="ru">Квант милосердия (2008)</title>
+  </programme>
+  <programme start="20261220214819 +0300" stop="20261220232632 +0300" channel="VideoArsenal">
+    <title lang="ru">Вой 3 (1987)</title>
+  </programme>
+  <programme start="20261220232632 +0300" stop="20261221013309 +0300" channel="VideoArsenal">
+    <title lang="ru">Парк Юрского периода (1993)</title>
+  </programme>
+  <programme start="20261221013309 +0300" stop="20261221030520 +0300" channel="VideoArsenal">
+    <title lang="ru">Дети кукурузы (1984)</title>
+  </programme>
+  <programme start="20261221030520 +0300" stop="20261221043429 +0300" channel="VideoArsenal">
+    <title lang="ru">Кит-убийца (2026)</title>
+  </programme>
+  <programme start="20261221043429 +0300" stop="20261221061534 +0300" channel="VideoArsenal">
+    <title lang="ru">Зверь (2026)</title>
+  </programme>
+  <programme start="20261221061534 +0300" stop="20261221073311 +0300" channel="VideoArsenal">
+    <title lang="ru">Арахнид (2026)</title>
+  </programme>
+  <programme start="20261221073311 +0300" stop="20261221090607 +0300" channel="VideoArsenal">
+    <title lang="ru">Лепрекон возвращается (2018)</title>
+  </programme>
+  <programme start="20261221090607 +0300" stop="20261221105341 +0300" channel="VideoArsenal">
+    <title lang="ru">Лило и Стич (2025)</title>
+  </programme>
+  <programme start="20261221105341 +0300" stop="20261221124747 +0300" channel="VideoArsenal">
+    <title lang="ru">Порождающая огонь (1984)</title>
+  </programme>
+  <programme start="20261221124747 +0300" stop="20261221143617 +0300" channel="VideoArsenal">
+    <title lang="ru">Нечто (1982)</title>
+  </programme>
+  <programme start="20261221143617 +0300" stop="20261221160330 +0300" channel="VideoArsenal">
+    <title lang="ru">Бегунья (2021)</title>
+  </programme>
+  <programme start="20261221160330 +0300" stop="20261221173218 +0300" channel="VideoArsenal">
+    <title lang="ru">Гробовщик (1988)</title>
+  </programme>
+  <programme start="20261221173218 +0300" stop="20261221192831 +0300" channel="VideoArsenal">
+    <title lang="ru">Клара и солнце (2026)</title>
+  </programme>
+  <programme start="20261221192831 +0300" stop="20261221210328 +0300" channel="VideoArsenal">
+    <title lang="ru">Серебряная пуля (1985)</title>
+  </programme>
+  <programme start="20261221210328 +0300" stop="20261221225037 +0300" channel="VideoArsenal">
+    <title lang="ru">Клетка (2000)</title>
+  </programme>
+  <programme start="20261221225037 +0300" stop="20261222001500 +0300" channel="VideoArsenal">
+    <title lang="ru">Синтетика (2026)</title>
+  </programme>
+  <programme start="20261222001500 +0300" stop="20261222021301 +0300" channel="VideoArsenal">
+    <title lang="ru">Апокалипсис Z- Новый мир (2026)</title>
+  </programme>
+  <programme start="20261222021301 +0300" stop="20261222040130 +0300" channel="VideoArsenal">
+    <title lang="ru">Клэйфейс (2026)</title>
+  </programme>
+  <programme start="20261222040130 +0300" stop="20261222053606 +0300" channel="VideoArsenal">
+    <title lang="ru">Кошачий глаз (1985)</title>
   </programme>
 </tv>
