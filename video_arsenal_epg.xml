@@ -3,262 +3,277 @@
   <channel id="VideoArsenal">
     <display-name lang="ru">VideoArsenal</display-name>
   </channel>
-  <programme start="20261221090600 +0300" stop="20261221105334 +0300" channel="VideoArsenal">
-    <title lang="ru">Лило и Стич (2025)</title>
-  </programme>
-  <programme start="20261221105334 +0300" stop="20261221131641 +0300" channel="VideoArsenal">
-    <title lang="ru">007- Координаты «Скайфолл» (2012)</title>
-  </programme>
-  <programme start="20261221131641 +0300" stop="20261221144821 +0300" channel="VideoArsenal">
-    <title lang="ru">Вой 4 (1988)</title>
-  </programme>
-  <programme start="20261221144821 +0300" stop="20261221165702 +0300" channel="VideoArsenal">
-    <title lang="ru">Парк Юрского периода 2- Затерянный мир (1997)</title>
-  </programme>
-  <programme start="20261221165702 +0300" stop="20261221183001 +0300" channel="VideoArsenal">
-    <title lang="ru">Дети кукурузы 2- Последняя жертва (1992)</title>
-  </programme>
-  <programme start="20261221183001 +0300" stop="20261221202411 +0300" channel="VideoArsenal">
-    <title lang="ru">Скорбь (1997)</title>
-  </programme>
-  <programme start="20261221202411 +0300" stop="20261221215341 +0300" channel="VideoArsenal">
-    <title lang="ru">Аппофениаки (2025)</title>
-  </programme>
-  <programme start="20261221215341 +0300" stop="20261221232752 +0300" channel="VideoArsenal">
-    <title lang="ru">Последнее проклятие (2025)</title>
-  </programme>
-  <programme start="20261221232752 +0300" stop="20261222005520 +0300" channel="VideoArsenal">
-    <title lang="ru">Лепрекон- Начало (2025)</title>
-  </programme>
-  <programme start="20261222005520 +0300" stop="20261222022302 +0300" channel="VideoArsenal">
-    <title lang="ru">Аэроплан (1980)</title>
-  </programme>
-  <programme start="20261222022302 +0300" stop="20261222050452 +0300" channel="VideoArsenal">
+  <programme start="20261223081800 +0300" stop="20261223105950 +0300" channel="VideoArsenal">
     <title lang="ru">Воспламеняющая взглядом 2 (2002)</title>
   </programme>
-  <programme start="20261222050452 +0300" stop="20261222062805 +0300" channel="VideoArsenal">
+  <programme start="20261223105950 +0300" stop="20261223122303 +0300" channel="VideoArsenal">
     <title lang="ru">Безумие (1974)</title>
   </programme>
-  <programme start="20261222062805 +0300" stop="20261222081657 +0300" channel="VideoArsenal">
+  <programme start="20261223122303 +0300" stop="20261223141154 +0300" channel="VideoArsenal">
     <title lang="ru">Ледяной драйв (2021)</title>
   </programme>
-  <programme start="20261222081657 +0300" stop="20261222094340 +0300" channel="VideoArsenal">
+  <programme start="20261223141154 +0300" stop="20261223153837 +0300" channel="VideoArsenal">
     <title lang="ru">Мороженщик (2026)</title>
   </programme>
-  <programme start="20261222094340 +0300" stop="20261222115223 +0300" channel="VideoArsenal">
+  <programme start="20261223153837 +0300" stop="20261223174721 +0300" channel="VideoArsenal">
     <title lang="ru">Посетитель музея (1989)</title>
   </programme>
-  <programme start="20261222115223 +0300" stop="20261222133023 +0300" channel="VideoArsenal">
+  <programme start="20261223174721 +0300" stop="20261223192521 +0300" channel="VideoArsenal">
     <title lang="ru">Максимальное ускорение (1986)</title>
   </programme>
-  <programme start="20261222133023 +0300" stop="20261222150339 +0300" channel="VideoArsenal">
+  <programme start="20261223192521 +0300" stop="20261223205837 +0300" channel="VideoArsenal">
     <title lang="ru">Клетка 2 (2009)</title>
   </programme>
-  <programme start="20261222150339 +0300" stop="20261222164926 +0300" channel="VideoArsenal">
+  <programme start="20261223205837 +0300" stop="20261223224424 +0300" channel="VideoArsenal">
     <title lang="ru">Кит- Во тьме глубин (2026)</title>
   </programme>
-  <programme start="20261222164926 +0300" stop="20261222191233 +0300" channel="VideoArsenal">
+  <programme start="20261223224424 +0300" stop="20261224002230 +0300" channel="VideoArsenal">
+    <title lang="ru">Апокалипсис Z- Новый мир (2026)</title>
+  </programme>
+  <programme start="20261224002230 +0300" stop="20261224020433 +0300" channel="VideoArsenal">
+    <title lang="ru">Кибер-девушки (2025)</title>
+  </programme>
+  <programme start="20261224020433 +0300" stop="20261224033306 +0300" channel="VideoArsenal">
+    <title lang="ru">Останься со мной (1986)</title>
+  </programme>
+  <programme start="20261224033306 +0300" stop="20261224055613 +0300" channel="VideoArsenal">
     <title lang="ru">007- Координаты «Скайфолл» (2012)</title>
   </programme>
-  <programme start="20261222191233 +0300" stop="20261222204414 +0300" channel="VideoArsenal">
+  <programme start="20261224055613 +0300" stop="20261224072753 +0300" channel="VideoArsenal">
     <title lang="ru">Вой 4 (1988)</title>
   </programme>
-  <programme start="20261222204414 +0300" stop="20261222225254 +0300" channel="VideoArsenal">
+  <programme start="20261224072753 +0300" stop="20261224093633 +0300" channel="VideoArsenal">
     <title lang="ru">Парк Юрского периода 2- Затерянный мир (1997)</title>
   </programme>
-  <programme start="20261222225254 +0300" stop="20261223002553 +0300" channel="VideoArsenal">
+  <programme start="20261224093633 +0300" stop="20261224110933 +0300" channel="VideoArsenal">
     <title lang="ru">Дети кукурузы 2- Последняя жертва (1992)</title>
   </programme>
-  <programme start="20261223002553 +0300" stop="20261223022004 +0300" channel="VideoArsenal">
+  <programme start="20261224110933 +0300" stop="20261224130343 +0300" channel="VideoArsenal">
     <title lang="ru">Скорбь (1997)</title>
   </programme>
-  <programme start="20261223022004 +0300" stop="20261223034934 +0300" channel="VideoArsenal">
+  <programme start="20261224130343 +0300" stop="20261224143313 +0300" channel="VideoArsenal">
     <title lang="ru">Аппофениаки (2025)</title>
   </programme>
-  <programme start="20261223034934 +0300" stop="20261223052344 +0300" channel="VideoArsenal">
+  <programme start="20261224143313 +0300" stop="20261224160723 +0300" channel="VideoArsenal">
     <title lang="ru">Последнее проклятие (2025)</title>
   </programme>
-  <programme start="20261223052344 +0300" stop="20261223065112 +0300" channel="VideoArsenal">
+  <programme start="20261224160723 +0300" stop="20261224173451 +0300" channel="VideoArsenal">
     <title lang="ru">Лепрекон- Начало (2025)</title>
   </programme>
-  <programme start="20261223065112 +0300" stop="20261223081854 +0300" channel="VideoArsenal">
+  <programme start="20261224173451 +0300" stop="20261224190233 +0300" channel="VideoArsenal">
     <title lang="ru">Аэроплан (1980)</title>
   </programme>
-  <programme start="20261223081854 +0300" stop="20261223110045 +0300" channel="VideoArsenal">
+  <programme start="20261224190233 +0300" stop="20261224214424 +0300" channel="VideoArsenal">
     <title lang="ru">Воспламеняющая взглядом 2 (2002)</title>
   </programme>
-  <programme start="20261223110045 +0300" stop="20261223122357 +0300" channel="VideoArsenal">
+  <programme start="20261224214424 +0300" stop="20261224230737 +0300" channel="VideoArsenal">
     <title lang="ru">Безумие (1974)</title>
   </programme>
-  <programme start="20261223122357 +0300" stop="20261223141249 +0300" channel="VideoArsenal">
+  <programme start="20261224230737 +0300" stop="20261225005628 +0300" channel="VideoArsenal">
     <title lang="ru">Ледяной драйв (2021)</title>
   </programme>
-  <programme start="20261223141249 +0300" stop="20261223153932 +0300" channel="VideoArsenal">
+  <programme start="20261225005628 +0300" stop="20261225022311 +0300" channel="VideoArsenal">
     <title lang="ru">Мороженщик (2026)</title>
   </programme>
-  <programme start="20261223153932 +0300" stop="20261223174816 +0300" channel="VideoArsenal">
+  <programme start="20261225022311 +0300" stop="20261225043155 +0300" channel="VideoArsenal">
     <title lang="ru">Посетитель музея (1989)</title>
   </programme>
-  <programme start="20261223174816 +0300" stop="20261223192615 +0300" channel="VideoArsenal">
+  <programme start="20261225043155 +0300" stop="20261225060954 +0300" channel="VideoArsenal">
     <title lang="ru">Максимальное ускорение (1986)</title>
   </programme>
-  <programme start="20261223192615 +0300" stop="20261223205931 +0300" channel="VideoArsenal">
+  <programme start="20261225060954 +0300" stop="20261225074310 +0300" channel="VideoArsenal">
     <title lang="ru">Клетка 2 (2009)</title>
   </programme>
-  <programme start="20261223205931 +0300" stop="20261223224519 +0300" channel="VideoArsenal">
+  <programme start="20261225074310 +0300" stop="20261225092858 +0300" channel="VideoArsenal">
     <title lang="ru">Кит- Во тьме глубин (2026)</title>
   </programme>
-  <programme start="20261223224519 +0300" stop="20261224010826 +0300" channel="VideoArsenal">
+  <programme start="20261225092858 +0300" stop="20261225110703 +0300" channel="VideoArsenal">
+    <title lang="ru">Апокалипсис Z- Новый мир (2026)</title>
+  </programme>
+  <programme start="20261225110703 +0300" stop="20261225124907 +0300" channel="VideoArsenal">
+    <title lang="ru">Кибер-девушки (2025)</title>
+  </programme>
+  <programme start="20261225124907 +0300" stop="20261225141740 +0300" channel="VideoArsenal">
+    <title lang="ru">Останься со мной (1986)</title>
+  </programme>
+  <programme start="20261225141740 +0300" stop="20261225164046 +0300" channel="VideoArsenal">
     <title lang="ru">007- Координаты «Скайфолл» (2012)</title>
   </programme>
-  <programme start="20261224010826 +0300" stop="20261224024006 +0300" channel="VideoArsenal">
+  <programme start="20261225164046 +0300" stop="20261225181227 +0300" channel="VideoArsenal">
     <title lang="ru">Вой 4 (1988)</title>
   </programme>
-  <programme start="20261224024006 +0300" stop="20261224044846 +0300" channel="VideoArsenal">
+  <programme start="20261225181227 +0300" stop="20261225202107 +0300" channel="VideoArsenal">
     <title lang="ru">Парк Юрского периода 2- Затерянный мир (1997)</title>
   </programme>
-  <programme start="20261224044846 +0300" stop="20261224062146 +0300" channel="VideoArsenal">
+  <programme start="20261225202107 +0300" stop="20261225215407 +0300" channel="VideoArsenal">
     <title lang="ru">Дети кукурузы 2- Последняя жертва (1992)</title>
   </programme>
-  <programme start="20261224062146 +0300" stop="20261224081556 +0300" channel="VideoArsenal">
+  <programme start="20261225215407 +0300" stop="20261225234817 +0300" channel="VideoArsenal">
     <title lang="ru">Скорбь (1997)</title>
   </programme>
-  <programme start="20261224081556 +0300" stop="20261224094526 +0300" channel="VideoArsenal">
+  <programme start="20261225234817 +0300" stop="20261226011747 +0300" channel="VideoArsenal">
     <title lang="ru">Аппофениаки (2025)</title>
   </programme>
-  <programme start="20261224094526 +0300" stop="20261224111936 +0300" channel="VideoArsenal">
+  <programme start="20261226011747 +0300" stop="20261226025157 +0300" channel="VideoArsenal">
     <title lang="ru">Последнее проклятие (2025)</title>
   </programme>
-  <programme start="20261224111936 +0300" stop="20261224124704 +0300" channel="VideoArsenal">
+  <programme start="20261226025157 +0300" stop="20261226041925 +0300" channel="VideoArsenal">
     <title lang="ru">Лепрекон- Начало (2025)</title>
   </programme>
-  <programme start="20261224124704 +0300" stop="20261224141446 +0300" channel="VideoArsenal">
+  <programme start="20261226041925 +0300" stop="20261226054707 +0300" channel="VideoArsenal">
     <title lang="ru">Аэроплан (1980)</title>
   </programme>
-  <programme start="20261224141446 +0300" stop="20261224165637 +0300" channel="VideoArsenal">
+  <programme start="20261226054707 +0300" stop="20261226082858 +0300" channel="VideoArsenal">
     <title lang="ru">Воспламеняющая взглядом 2 (2002)</title>
   </programme>
-  <programme start="20261224165637 +0300" stop="20261224181950 +0300" channel="VideoArsenal">
+  <programme start="20261226082858 +0300" stop="20261226095211 +0300" channel="VideoArsenal">
     <title lang="ru">Безумие (1974)</title>
   </programme>
-  <programme start="20261224181950 +0300" stop="20261224200841 +0300" channel="VideoArsenal">
+  <programme start="20261226095211 +0300" stop="20261226114102 +0300" channel="VideoArsenal">
     <title lang="ru">Ледяной драйв (2021)</title>
   </programme>
-  <programme start="20261224200841 +0300" stop="20261224213524 +0300" channel="VideoArsenal">
+  <programme start="20261226114102 +0300" stop="20261226130745 +0300" channel="VideoArsenal">
     <title lang="ru">Мороженщик (2026)</title>
   </programme>
-  <programme start="20261224213524 +0300" stop="20261224234408 +0300" channel="VideoArsenal">
+  <programme start="20261226130745 +0300" stop="20261226151629 +0300" channel="VideoArsenal">
     <title lang="ru">Посетитель музея (1989)</title>
   </programme>
-  <programme start="20261224234408 +0300" stop="20261225012207 +0300" channel="VideoArsenal">
+  <programme start="20261226151629 +0300" stop="20261226165428 +0300" channel="VideoArsenal">
     <title lang="ru">Максимальное ускорение (1986)</title>
   </programme>
-  <programme start="20261225012207 +0300" stop="20261225025523 +0300" channel="VideoArsenal">
+  <programme start="20261226165428 +0300" stop="20261226182744 +0300" channel="VideoArsenal">
     <title lang="ru">Клетка 2 (2009)</title>
   </programme>
-  <programme start="20261225025523 +0300" stop="20261225044111 +0300" channel="VideoArsenal">
+  <programme start="20261226182744 +0300" stop="20261226201332 +0300" channel="VideoArsenal">
     <title lang="ru">Кит- Во тьме глубин (2026)</title>
   </programme>
-  <programme start="20261225044111 +0300" stop="20261225070418 +0300" channel="VideoArsenal">
+  <programme start="20261226201332 +0300" stop="20261226215137 +0300" channel="VideoArsenal">
+    <title lang="ru">Апокалипсис Z- Новый мир (2026)</title>
+  </programme>
+  <programme start="20261226215137 +0300" stop="20261226233341 +0300" channel="VideoArsenal">
+    <title lang="ru">Кибер-девушки (2025)</title>
+  </programme>
+  <programme start="20261226233341 +0300" stop="20261227010213 +0300" channel="VideoArsenal">
+    <title lang="ru">Останься со мной (1986)</title>
+  </programme>
+  <programme start="20261227010213 +0300" stop="20261227032520 +0300" channel="VideoArsenal">
     <title lang="ru">007- Координаты «Скайфолл» (2012)</title>
   </programme>
-  <programme start="20261225070418 +0300" stop="20261225083558 +0300" channel="VideoArsenal">
+  <programme start="20261227032520 +0300" stop="20261227045701 +0300" channel="VideoArsenal">
     <title lang="ru">Вой 4 (1988)</title>
   </programme>
-  <programme start="20261225083558 +0300" stop="20261225104438 +0300" channel="VideoArsenal">
+  <programme start="20261227045701 +0300" stop="20261227070541 +0300" channel="VideoArsenal">
     <title lang="ru">Парк Юрского периода 2- Затерянный мир (1997)</title>
   </programme>
-  <programme start="20261225104438 +0300" stop="20261225121738 +0300" channel="VideoArsenal">
+  <programme start="20261227070541 +0300" stop="20261227083841 +0300" channel="VideoArsenal">
     <title lang="ru">Дети кукурузы 2- Последняя жертва (1992)</title>
   </programme>
-  <programme start="20261225121738 +0300" stop="20261225141148 +0300" channel="VideoArsenal">
+  <programme start="20261227083841 +0300" stop="20261227103251 +0300" channel="VideoArsenal">
     <title lang="ru">Скорбь (1997)</title>
   </programme>
-  <programme start="20261225141148 +0300" stop="20261225154118 +0300" channel="VideoArsenal">
+  <programme start="20261227103251 +0300" stop="20261227120221 +0300" channel="VideoArsenal">
     <title lang="ru">Аппофениаки (2025)</title>
   </programme>
-  <programme start="20261225154118 +0300" stop="20261225171529 +0300" channel="VideoArsenal">
+  <programme start="20261227120221 +0300" stop="20261227133631 +0300" channel="VideoArsenal">
     <title lang="ru">Последнее проклятие (2025)</title>
   </programme>
-  <programme start="20261225171529 +0300" stop="20261225184256 +0300" channel="VideoArsenal">
+  <programme start="20261227133631 +0300" stop="20261227150359 +0300" channel="VideoArsenal">
     <title lang="ru">Лепрекон- Начало (2025)</title>
   </programme>
-  <programme start="20261225184256 +0300" stop="20261225201039 +0300" channel="VideoArsenal">
+  <programme start="20261227150359 +0300" stop="20261227163141 +0300" channel="VideoArsenal">
     <title lang="ru">Аэроплан (1980)</title>
   </programme>
-  <programme start="20261225201039 +0300" stop="20261225225229 +0300" channel="VideoArsenal">
+  <programme start="20261227163141 +0300" stop="20261227191332 +0300" channel="VideoArsenal">
     <title lang="ru">Воспламеняющая взглядом 2 (2002)</title>
   </programme>
-  <programme start="20261225225229 +0300" stop="20261226001542 +0300" channel="VideoArsenal">
+  <programme start="20261227191332 +0300" stop="20261227203644 +0300" channel="VideoArsenal">
     <title lang="ru">Безумие (1974)</title>
   </programme>
-  <programme start="20261226001542 +0300" stop="20261226020433 +0300" channel="VideoArsenal">
+  <programme start="20261227203644 +0300" stop="20261227222536 +0300" channel="VideoArsenal">
     <title lang="ru">Ледяной драйв (2021)</title>
   </programme>
-  <programme start="20261226020433 +0300" stop="20261226033116 +0300" channel="VideoArsenal">
+  <programme start="20261227222536 +0300" stop="20261227235219 +0300" channel="VideoArsenal">
     <title lang="ru">Мороженщик (2026)</title>
   </programme>
-  <programme start="20261226033116 +0300" stop="20261226054000 +0300" channel="VideoArsenal">
+  <programme start="20261227235219 +0300" stop="20261228020103 +0300" channel="VideoArsenal">
     <title lang="ru">Посетитель музея (1989)</title>
   </programme>
-  <programme start="20261226054000 +0300" stop="20261226071800 +0300" channel="VideoArsenal">
+  <programme start="20261228020103 +0300" stop="20261228033902 +0300" channel="VideoArsenal">
     <title lang="ru">Максимальное ускорение (1986)</title>
   </programme>
-  <programme start="20261226071800 +0300" stop="20261226085116 +0300" channel="VideoArsenal">
+  <programme start="20261228033902 +0300" stop="20261228051218 +0300" channel="VideoArsenal">
     <title lang="ru">Клетка 2 (2009)</title>
   </programme>
-  <programme start="20261226085116 +0300" stop="20261226103703 +0300" channel="VideoArsenal">
+  <programme start="20261228051218 +0300" stop="20261228065806 +0300" channel="VideoArsenal">
     <title lang="ru">Кит- Во тьме глубин (2026)</title>
   </programme>
-  <programme start="20261226103703 +0300" stop="20261226130010 +0300" channel="VideoArsenal">
+  <programme start="20261228065806 +0300" stop="20261228083611 +0300" channel="VideoArsenal">
+    <title lang="ru">Апокалипсис Z- Новый мир (2026)</title>
+  </programme>
+  <programme start="20261228083611 +0300" stop="20261228101814 +0300" channel="VideoArsenal">
+    <title lang="ru">Кибер-девушки (2025)</title>
+  </programme>
+  <programme start="20261228101814 +0300" stop="20261228114647 +0300" channel="VideoArsenal">
+    <title lang="ru">Останься со мной (1986)</title>
+  </programme>
+  <programme start="20261228114647 +0300" stop="20261228140954 +0300" channel="VideoArsenal">
     <title lang="ru">007- Координаты «Скайфолл» (2012)</title>
   </programme>
-  <programme start="20261226130010 +0300" stop="20261226143150 +0300" channel="VideoArsenal">
+  <programme start="20261228140954 +0300" stop="20261228154134 +0300" channel="VideoArsenal">
     <title lang="ru">Вой 4 (1988)</title>
   </programme>
-  <programme start="20261226143150 +0300" stop="20261226164031 +0300" channel="VideoArsenal">
+  <programme start="20261228154134 +0300" stop="20261228175015 +0300" channel="VideoArsenal">
     <title lang="ru">Парк Юрского периода 2- Затерянный мир (1997)</title>
   </programme>
-  <programme start="20261226164031 +0300" stop="20261226181330 +0300" channel="VideoArsenal">
+  <programme start="20261228175015 +0300" stop="20261228192314 +0300" channel="VideoArsenal">
     <title lang="ru">Дети кукурузы 2- Последняя жертва (1992)</title>
   </programme>
-  <programme start="20261226181330 +0300" stop="20261226200740 +0300" channel="VideoArsenal">
+  <programme start="20261228192314 +0300" stop="20261228211725 +0300" channel="VideoArsenal">
     <title lang="ru">Скорбь (1997)</title>
   </programme>
-  <programme start="20261226200740 +0300" stop="20261226213710 +0300" channel="VideoArsenal">
+  <programme start="20261228211725 +0300" stop="20261228224655 +0300" channel="VideoArsenal">
     <title lang="ru">Аппофениаки (2025)</title>
   </programme>
-  <programme start="20261226213710 +0300" stop="20261226231121 +0300" channel="VideoArsenal">
+  <programme start="20261228224655 +0300" stop="20261229002105 +0300" channel="VideoArsenal">
     <title lang="ru">Последнее проклятие (2025)</title>
   </programme>
-  <programme start="20261226231121 +0300" stop="20261227003849 +0300" channel="VideoArsenal">
+  <programme start="20261229002105 +0300" stop="20261229014833 +0300" channel="VideoArsenal">
     <title lang="ru">Лепрекон- Начало (2025)</title>
   </programme>
-  <programme start="20261227003849 +0300" stop="20261227020631 +0300" channel="VideoArsenal">
+  <programme start="20261229014833 +0300" stop="20261229031615 +0300" channel="VideoArsenal">
     <title lang="ru">Аэроплан (1980)</title>
   </programme>
-  <programme start="20261227020631 +0300" stop="20261227044822 +0300" channel="VideoArsenal">
+  <programme start="20261229031615 +0300" stop="20261229055806 +0300" channel="VideoArsenal">
     <title lang="ru">Воспламеняющая взглядом 2 (2002)</title>
   </programme>
-  <programme start="20261227044822 +0300" stop="20261227061134 +0300" channel="VideoArsenal">
+  <programme start="20261229055806 +0300" stop="20261229072118 +0300" channel="VideoArsenal">
     <title lang="ru">Безумие (1974)</title>
   </programme>
-  <programme start="20261227061134 +0300" stop="20261227080026 +0300" channel="VideoArsenal">
+  <programme start="20261229072118 +0300" stop="20261229091010 +0300" channel="VideoArsenal">
     <title lang="ru">Ледяной драйв (2021)</title>
   </programme>
-  <programme start="20261227080026 +0300" stop="20261227092709 +0300" channel="VideoArsenal">
+  <programme start="20261229091010 +0300" stop="20261229103653 +0300" channel="VideoArsenal">
     <title lang="ru">Мороженщик (2026)</title>
   </programme>
-  <programme start="20261227092709 +0300" stop="20261227113552 +0300" channel="VideoArsenal">
+  <programme start="20261229103653 +0300" stop="20261229124537 +0300" channel="VideoArsenal">
     <title lang="ru">Посетитель музея (1989)</title>
   </programme>
-  <programme start="20261227113552 +0300" stop="20261227131352 +0300" channel="VideoArsenal">
+  <programme start="20261229124537 +0300" stop="20261229142336 +0300" channel="VideoArsenal">
     <title lang="ru">Максимальное ускорение (1986)</title>
   </programme>
-  <programme start="20261227131352 +0300" stop="20261227144708 +0300" channel="VideoArsenal">
+  <programme start="20261229142336 +0300" stop="20261229155652 +0300" channel="VideoArsenal">
     <title lang="ru">Клетка 2 (2009)</title>
   </programme>
-  <programme start="20261227144708 +0300" stop="20261227163255 +0300" channel="VideoArsenal">
+  <programme start="20261229155652 +0300" stop="20261229174240 +0300" channel="VideoArsenal">
     <title lang="ru">Кит- Во тьме глубин (2026)</title>
+  </programme>
+  <programme start="20261229174240 +0300" stop="20261229192045 +0300" channel="VideoArsenal">
+    <title lang="ru">Апокалипсис Z- Новый мир (2026)</title>
+  </programme>
+  <programme start="20261229192045 +0300" stop="20261229210248 +0300" channel="VideoArsenal">
+    <title lang="ru">Кибер-девушки (2025)</title>
+  </programme>
+  <programme start="20261229210248 +0300" stop="20261229223121 +0300" channel="VideoArsenal">
+    <title lang="ru">Останься со мной (1986)</title>
   </programme>
 </tv>
