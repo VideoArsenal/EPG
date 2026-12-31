@@ -3,76 +3,223 @@
   <channel id="VideoArsenal">
     <display-name lang="ru">VideoArsenal</display-name>
   </channel>
-  <programme start="20261230093100 +0300" stop="20261230110510 +0300" channel="VideoArsenal">
-    <title lang="ru">Последнее проклятие (2025)</title>
-  </programme>
-  <programme start="20261230110510 +0300" stop="20261230123238 +0300" channel="VideoArsenal">
-    <title lang="ru">Лепрекон- Начало (2025)</title>
-  </programme>
-  <programme start="20261230123238 +0300" stop="20261230140020 +0300" channel="VideoArsenal">
-    <title lang="ru">Аэроплан (1980)</title>
-  </programme>
-  <programme start="20261230140020 +0300" stop="20261230164211 +0300" channel="VideoArsenal">
-    <title lang="ru">Воспламеняющая взглядом 2 (2002)</title>
-  </programme>
-  <programme start="20261230164211 +0300" stop="20261230180523 +0300" channel="VideoArsenal">
-    <title lang="ru">Безумие (1974)</title>
-  </programme>
-  <programme start="20261230180523 +0300" stop="20261230195415 +0300" channel="VideoArsenal">
-    <title lang="ru">Ледяной драйв (2021)</title>
-  </programme>
-  <programme start="20261230195415 +0300" stop="20261230212058 +0300" channel="VideoArsenal">
-    <title lang="ru">Мороженщик (2026)</title>
-  </programme>
-  <programme start="20261230212058 +0300" stop="20261230232942 +0300" channel="VideoArsenal">
-    <title lang="ru">Посетитель музея (1989)</title>
-  </programme>
-  <programme start="20261230232942 +0300" stop="20261231010741 +0300" channel="VideoArsenal">
-    <title lang="ru">Максимальное ускорение (1986)</title>
-  </programme>
-  <programme start="20261231010741 +0300" stop="20261231024057 +0300" channel="VideoArsenal">
-    <title lang="ru">Клетка 2 (2009)</title>
-  </programme>
-  <programme start="20261231024057 +0300" stop="20261231042644 +0300" channel="VideoArsenal">
-    <title lang="ru">Кит- Во тьме глубин (2026)</title>
-  </programme>
-  <programme start="20261231042644 +0300" stop="20261231060450 +0300" channel="VideoArsenal">
-    <title lang="ru">Апокалипсис Z- Новый мир (2026)</title>
-  </programme>
-  <programme start="20261231060450 +0300" stop="20261231074653 +0300" channel="VideoArsenal">
-    <title lang="ru">Кибер-девушки (2025)</title>
-  </programme>
-  <programme start="20261231074653 +0300" stop="20261231091526 +0300" channel="VideoArsenal">
-    <title lang="ru">Останься со мной (1986)</title>
-  </programme>
-  <programme start="20261231091526 +0300" stop="20261231104552 +0300" channel="VideoArsenal">
-    <title lang="ru">Честная игра (1995)</title>
-  </programme>
-  <programme start="20261231104552 +0300" stop="20261231123803 +0300" channel="VideoArsenal">
-    <title lang="ru">Последний дом (2026)</title>
-  </programme>
-  <programme start="20261231123803 +0300" stop="20261231150157 +0300" channel="VideoArsenal">
-    <title lang="ru">Я видел дьявола (2010)</title>
-  </programme>
-  <programme start="20261231150157 +0300" stop="20261231164450 +0300" channel="VideoArsenal">
-    <title lang="ru">Один дома (1990)</title>
-  </programme>
-  <programme start="20261231164450 +0300" stop="20261231184451 +0300" channel="VideoArsenal">
-    <title lang="ru">Один дома 2- Затерянный в Нью-Йорке (1992)</title>
-  </programme>
-  <programme start="20261231184451 +0300" stop="20261231202715 +0300" channel="VideoArsenal">
+  <programme start="20261231184500 +0300" stop="20261231202723 +0300" channel="VideoArsenal">
     <title lang="ru">Один дома 3 (1997)</title>
   </programme>
-  <programme start="20261231202715 +0300" stop="20261231215112 +0300" channel="VideoArsenal">
+  <programme start="20261231202723 +0300" stop="20261231215121 +0300" channel="VideoArsenal">
     <title lang="ru">Один дома 4 (2002)</title>
   </programme>
-  <programme start="20261231215112 +0300" stop="20261231232123 +0300" channel="VideoArsenal">
+  <programme start="20261231215121 +0300" stop="20261231232131 +0300" channel="VideoArsenal">
     <title lang="ru">Один дома 5- Праздничное ограбление (2012)</title>
   </programme>
-  <programme start="20261231232123 +0300" stop="20270101010739 +0300" channel="VideoArsenal">
+  <programme start="20261231232131 +0300" stop="20270101010747 +0300" channel="VideoArsenal">
     <title lang="ru">Гремлины (1984)</title>
   </programme>
-  <programme start="20270101010739 +0300" stop="20270101025405 +0300" channel="VideoArsenal">
+  <programme start="20270101010747 +0300" stop="20270101025413 +0300" channel="VideoArsenal">
     <title lang="ru">Гремлины 2- Новенькая партия (1990)</title>
+  </programme>
+  <programme start="20270101025413 +0300" stop="20270101045447 +0300" channel="VideoArsenal">
+    <title lang="ru">Долгий поцелуй на ночь (1996)</title>
+  </programme>
+  <programme start="20270101045447 +0300" stop="20270101070657 +0300" channel="VideoArsenal">
+    <title lang="ru">Крепкий орешек (1988)</title>
+  </programme>
+  <programme start="20270101070657 +0300" stop="20270101084756 +0300" channel="VideoArsenal">
+    <title lang="ru">Турбулентность (1997)</title>
+  </programme>
+  <programme start="20270101084756 +0300" stop="20270101101823 +0300" channel="VideoArsenal">
+    <title lang="ru">Честная игра (1995)</title>
+  </programme>
+  <programme start="20270101101823 +0300" stop="20270101121033 +0300" channel="VideoArsenal">
+    <title lang="ru">Последний дом (2026)</title>
+  </programme>
+  <programme start="20270101121033 +0300" stop="20270101143428 +0300" channel="VideoArsenal">
+    <title lang="ru">Я видел дьявола (2010)</title>
+  </programme>
+  <programme start="20270101143428 +0300" stop="20270101161721 +0300" channel="VideoArsenal">
+    <title lang="ru">Один дома (1990)</title>
+  </programme>
+  <programme start="20270101161721 +0300" stop="20270101181722 +0300" channel="VideoArsenal">
+    <title lang="ru">Один дома 2- Затерянный в Нью-Йорке (1992)</title>
+  </programme>
+  <programme start="20270101181722 +0300" stop="20270101195945 +0300" channel="VideoArsenal">
+    <title lang="ru">Один дома 3 (1997)</title>
+  </programme>
+  <programme start="20270101195945 +0300" stop="20270101212343 +0300" channel="VideoArsenal">
+    <title lang="ru">Один дома 4 (2002)</title>
+  </programme>
+  <programme start="20270101212343 +0300" stop="20270101225353 +0300" channel="VideoArsenal">
+    <title lang="ru">Один дома 5- Праздничное ограбление (2012)</title>
+  </programme>
+  <programme start="20270101225353 +0300" stop="20270102004009 +0300" channel="VideoArsenal">
+    <title lang="ru">Гремлины (1984)</title>
+  </programme>
+  <programme start="20270102004009 +0300" stop="20270102022635 +0300" channel="VideoArsenal">
+    <title lang="ru">Гремлины 2- Новенькая партия (1990)</title>
+  </programme>
+  <programme start="20270102022635 +0300" stop="20270102042709 +0300" channel="VideoArsenal">
+    <title lang="ru">Долгий поцелуй на ночь (1996)</title>
+  </programme>
+  <programme start="20270102042709 +0300" stop="20270102063919 +0300" channel="VideoArsenal">
+    <title lang="ru">Крепкий орешек (1988)</title>
+  </programme>
+  <programme start="20270102063919 +0300" stop="20270102082018 +0300" channel="VideoArsenal">
+    <title lang="ru">Турбулентность (1997)</title>
+  </programme>
+  <programme start="20270102082018 +0300" stop="20270102095045 +0300" channel="VideoArsenal">
+    <title lang="ru">Честная игра (1995)</title>
+  </programme>
+  <programme start="20270102095045 +0300" stop="20270102114255 +0300" channel="VideoArsenal">
+    <title lang="ru">Последний дом (2026)</title>
+  </programme>
+  <programme start="20270102114255 +0300" stop="20270102140650 +0300" channel="VideoArsenal">
+    <title lang="ru">Я видел дьявола (2010)</title>
+  </programme>
+  <programme start="20270102140650 +0300" stop="20270102154943 +0300" channel="VideoArsenal">
+    <title lang="ru">Один дома (1990)</title>
+  </programme>
+  <programme start="20270102154943 +0300" stop="20270102174944 +0300" channel="VideoArsenal">
+    <title lang="ru">Один дома 2- Затерянный в Нью-Йорке (1992)</title>
+  </programme>
+  <programme start="20270102174944 +0300" stop="20270102193207 +0300" channel="VideoArsenal">
+    <title lang="ru">Один дома 3 (1997)</title>
+  </programme>
+  <programme start="20270102193207 +0300" stop="20270102205605 +0300" channel="VideoArsenal">
+    <title lang="ru">Один дома 4 (2002)</title>
+  </programme>
+  <programme start="20270102205605 +0300" stop="20270102222615 +0300" channel="VideoArsenal">
+    <title lang="ru">Один дома 5- Праздничное ограбление (2012)</title>
+  </programme>
+  <programme start="20270102222615 +0300" stop="20270103001231 +0300" channel="VideoArsenal">
+    <title lang="ru">Гремлины (1984)</title>
+  </programme>
+  <programme start="20270103001231 +0300" stop="20270103015857 +0300" channel="VideoArsenal">
+    <title lang="ru">Гремлины 2- Новенькая партия (1990)</title>
+  </programme>
+  <programme start="20270103015857 +0300" stop="20270103035931 +0300" channel="VideoArsenal">
+    <title lang="ru">Долгий поцелуй на ночь (1996)</title>
+  </programme>
+  <programme start="20270103035931 +0300" stop="20270103061141 +0300" channel="VideoArsenal">
+    <title lang="ru">Крепкий орешек (1988)</title>
+  </programme>
+  <programme start="20270103061141 +0300" stop="20270103075241 +0300" channel="VideoArsenal">
+    <title lang="ru">Турбулентность (1997)</title>
+  </programme>
+  <programme start="20270103075241 +0300" stop="20270103092307 +0300" channel="VideoArsenal">
+    <title lang="ru">Честная игра (1995)</title>
+  </programme>
+  <programme start="20270103092307 +0300" stop="20270103111518 +0300" channel="VideoArsenal">
+    <title lang="ru">Последний дом (2026)</title>
+  </programme>
+  <programme start="20270103111518 +0300" stop="20270103133912 +0300" channel="VideoArsenal">
+    <title lang="ru">Я видел дьявола (2010)</title>
+  </programme>
+  <programme start="20270103133912 +0300" stop="20270103152205 +0300" channel="VideoArsenal">
+    <title lang="ru">Один дома (1990)</title>
+  </programme>
+  <programme start="20270103152205 +0300" stop="20270103172206 +0300" channel="VideoArsenal">
+    <title lang="ru">Один дома 2- Затерянный в Нью-Йорке (1992)</title>
+  </programme>
+  <programme start="20270103172206 +0300" stop="20270103190429 +0300" channel="VideoArsenal">
+    <title lang="ru">Один дома 3 (1997)</title>
+  </programme>
+  <programme start="20270103190429 +0300" stop="20270103202827 +0300" channel="VideoArsenal">
+    <title lang="ru">Один дома 4 (2002)</title>
+  </programme>
+  <programme start="20270103202827 +0300" stop="20270103215837 +0300" channel="VideoArsenal">
+    <title lang="ru">Один дома 5- Праздничное ограбление (2012)</title>
+  </programme>
+  <programme start="20270103215837 +0300" stop="20270103234453 +0300" channel="VideoArsenal">
+    <title lang="ru">Гремлины (1984)</title>
+  </programme>
+  <programme start="20270103234453 +0300" stop="20270104013120 +0300" channel="VideoArsenal">
+    <title lang="ru">Гремлины 2- Новенькая партия (1990)</title>
+  </programme>
+  <programme start="20270104013120 +0300" stop="20270104033153 +0300" channel="VideoArsenal">
+    <title lang="ru">Долгий поцелуй на ночь (1996)</title>
+  </programme>
+  <programme start="20270104033153 +0300" stop="20270104054403 +0300" channel="VideoArsenal">
+    <title lang="ru">Крепкий орешек (1988)</title>
+  </programme>
+  <programme start="20270104054403 +0300" stop="20270104072503 +0300" channel="VideoArsenal">
+    <title lang="ru">Турбулентность (1997)</title>
+  </programme>
+  <programme start="20270104072503 +0300" stop="20270104085529 +0300" channel="VideoArsenal">
+    <title lang="ru">Честная игра (1995)</title>
+  </programme>
+  <programme start="20270104085529 +0300" stop="20270104104740 +0300" channel="VideoArsenal">
+    <title lang="ru">Последний дом (2026)</title>
+  </programme>
+  <programme start="20270104104740 +0300" stop="20270104131134 +0300" channel="VideoArsenal">
+    <title lang="ru">Я видел дьявола (2010)</title>
+  </programme>
+  <programme start="20270104131134 +0300" stop="20270104145427 +0300" channel="VideoArsenal">
+    <title lang="ru">Один дома (1990)</title>
+  </programme>
+  <programme start="20270104145427 +0300" stop="20270104165428 +0300" channel="VideoArsenal">
+    <title lang="ru">Один дома 2- Затерянный в Нью-Йорке (1992)</title>
+  </programme>
+  <programme start="20270104165428 +0300" stop="20270104183651 +0300" channel="VideoArsenal">
+    <title lang="ru">Один дома 3 (1997)</title>
+  </programme>
+  <programme start="20270104183651 +0300" stop="20270104200049 +0300" channel="VideoArsenal">
+    <title lang="ru">Один дома 4 (2002)</title>
+  </programme>
+  <programme start="20270104200049 +0300" stop="20270104213059 +0300" channel="VideoArsenal">
+    <title lang="ru">Один дома 5- Праздничное ограбление (2012)</title>
+  </programme>
+  <programme start="20270104213059 +0300" stop="20270104231715 +0300" channel="VideoArsenal">
+    <title lang="ru">Гремлины (1984)</title>
+  </programme>
+  <programme start="20270104231715 +0300" stop="20270105010342 +0300" channel="VideoArsenal">
+    <title lang="ru">Гремлины 2- Новенькая партия (1990)</title>
+  </programme>
+  <programme start="20270105010342 +0300" stop="20270105030415 +0300" channel="VideoArsenal">
+    <title lang="ru">Долгий поцелуй на ночь (1996)</title>
+  </programme>
+  <programme start="20270105030415 +0300" stop="20270105051625 +0300" channel="VideoArsenal">
+    <title lang="ru">Крепкий орешек (1988)</title>
+  </programme>
+  <programme start="20270105051625 +0300" stop="20270105065725 +0300" channel="VideoArsenal">
+    <title lang="ru">Турбулентность (1997)</title>
+  </programme>
+  <programme start="20270105065725 +0300" stop="20270105082751 +0300" channel="VideoArsenal">
+    <title lang="ru">Честная игра (1995)</title>
+  </programme>
+  <programme start="20270105082751 +0300" stop="20270105102002 +0300" channel="VideoArsenal">
+    <title lang="ru">Последний дом (2026)</title>
+  </programme>
+  <programme start="20270105102002 +0300" stop="20270105124356 +0300" channel="VideoArsenal">
+    <title lang="ru">Я видел дьявола (2010)</title>
+  </programme>
+  <programme start="20270105124356 +0300" stop="20270105142649 +0300" channel="VideoArsenal">
+    <title lang="ru">Один дома (1990)</title>
+  </programme>
+  <programme start="20270105142649 +0300" stop="20270105162650 +0300" channel="VideoArsenal">
+    <title lang="ru">Один дома 2- Затерянный в Нью-Йорке (1992)</title>
+  </programme>
+  <programme start="20270105162650 +0300" stop="20270105180913 +0300" channel="VideoArsenal">
+    <title lang="ru">Один дома 3 (1997)</title>
+  </programme>
+  <programme start="20270105180913 +0300" stop="20270105193311 +0300" channel="VideoArsenal">
+    <title lang="ru">Один дома 4 (2002)</title>
+  </programme>
+  <programme start="20270105193311 +0300" stop="20270105210321 +0300" channel="VideoArsenal">
+    <title lang="ru">Один дома 5- Праздничное ограбление (2012)</title>
+  </programme>
+  <programme start="20270105210321 +0300" stop="20270105224937 +0300" channel="VideoArsenal">
+    <title lang="ru">Гремлины (1984)</title>
+  </programme>
+  <programme start="20270105224937 +0300" stop="20270106003604 +0300" channel="VideoArsenal">
+    <title lang="ru">Гремлины 2- Новенькая партия (1990)</title>
+  </programme>
+  <programme start="20270106003604 +0300" stop="20270106023637 +0300" channel="VideoArsenal">
+    <title lang="ru">Долгий поцелуй на ночь (1996)</title>
+  </programme>
+  <programme start="20270106023637 +0300" stop="20270106044847 +0300" channel="VideoArsenal">
+    <title lang="ru">Крепкий орешек (1988)</title>
+  </programme>
+  <programme start="20270106044847 +0300" stop="20270106062947 +0300" channel="VideoArsenal">
+    <title lang="ru">Турбулентность (1997)</title>
   </programme>
 </tv>
